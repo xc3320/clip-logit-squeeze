@@ -1,0 +1,479 @@
+{
+  "dataset": "caltech101",
+  "tag": "p0_caltech5",
+  "methods": [
+    "clip0",
+    "vis_probe",
+    "naive",
+    "cal_only",
+    "gate_naive",
+    "gate_calibrated",
+    "gate_cal_bal"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.812,
+        "std": 0.0016
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8639,
+        "std": 0.0009
+      }
+    },
+    "vis_probe": {
+      "base_acc": {
+        "mean": 0.9303,
+        "std": 0.0082
+      },
+      "novel_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "naive": {
+      "base_acc": {
+        "mean": 0.8402,
+        "std": 0.0021
+      },
+      "novel_acc": {
+        "mean": 0.9166,
+        "std": 0.0002
+      },
+      "hm": {
+        "mean": 0.8767,
+        "std": 0.0012
+      }
+    },
+    "cal_only": {
+      "base_acc": {
+        "mean": 0.9378,
+        "std": 0.013
+      },
+      "novel_acc": {
+        "mean": 0.2778,
+        "std": 0.006
+      },
+      "hm": {
+        "mean": 0.4286,
+        "std": 0.0064
+      }
+    },
+    "gate_naive": {
+      "base_acc": {
+        "mean": 0.6627,
+        "std": 0.0086
+      },
+      "novel_acc": {
+        "mean": 0.9392,
+        "std": 0.0001
+      },
+      "hm": {
+        "mean": 0.7771,
+        "std": 0.0059
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.8791,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.9177,
+        "std": 0.0005
+      },
+      "hm": {
+        "mean": 0.898,
+        "std": 0.0012
+      }
+    },
+    "gate_cal_bal": {
+      "base_acc": {
+        "mean": 0.8795,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.9164,
+        "std": 0.0008
+      },
+      "hm": {
+        "mean": 0.8976,
+        "std": 0.001
+      }
+    }
+  },
+  "mechanism": {
+    "text_std": 2.6455,
+    "text_mean": 17.9264,
+    "vis_std": 0.1021,
+    "vis_mean": 0.0,
+    "vis_to_text_std_ratio": 0.0386,
+    "gate_base_text_weight_mean": 0.8646,
+    "gate_base_text_weight_min": 0.3,
+    "rel_min": 0.0125,
+    "rel_max": 1.0
+  },
+  "per_seed": [
+    {
+      "dataset": "caltech101",
+      "seed": 0,
+      "n_base": 50,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8146,
+          "novel_acc": 0.9229,
+          "hm": 0.8654,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "vis_probe": {
+          "base_acc": 0.9412,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "naive": {
+          "base_acc": 0.8436,
+          "novel_acc": 0.9169,
+          "hm": 0.8787,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "cal_only": {
+          "base_acc": 0.9338,
+          "novel_acc": 0.2786,
+          "hm": 0.4292,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_naive": {
+          "base_acc": 0.6468,
+          "novel_acc": 0.9394,
+          "hm": 0.7661,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8807,
+          "novel_acc": 0.9175,
+          "hm": 0.8987,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8807,
+          "novel_acc": 0.9172,
+          "hm": 0.8985,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "mechanism": {
+        "text_std": 2.6448,
+        "text_mean": 17.9297,
+        "vis_std": 0.1022,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0386,
+        "gate_base_text_weight_mean": 0.8621,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 1,
+      "n_base": 50,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8102,
+          "novel_acc": 0.9229,
+          "hm": 0.8629,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "vis_probe": {
+          "base_acc": 0.9255,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "naive": {
+          "base_acc": 0.8386,
+          "novel_acc": 0.9165,
+          "hm": 0.8758,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "cal_only": {
+          "base_acc": 0.9281,
+          "novel_acc": 0.2723,
+          "hm": 0.4211,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_naive": {
+          "base_acc": 0.6695,
+          "novel_acc": 0.9391,
+          "hm": 0.7817,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8815,
+          "novel_acc": 0.9181,
+          "hm": 0.8994,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8824,
+          "novel_acc": 0.9149,
+          "hm": 0.8984,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "mechanism": {
+        "text_std": 2.6451,
+        "text_mean": 17.9224,
+        "vis_std": 0.1014,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0383,
+        "gate_base_text_weight_mean": 0.8694,
+        "gate_base_text_weight_min": 0.3184,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0625,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 2,
+      "n_base": 50,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8117,
+          "novel_acc": 0.9229,
+          "hm": 0.8637,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "vis_probe": {
+          "base_acc": 0.9173,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "naive": {
+          "base_acc": 0.8379,
+          "novel_acc": 0.9165,
+          "hm": 0.8755,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "cal_only": {
+          "base_acc": 0.9259,
+          "novel_acc": 0.285,
+          "hm": 0.4358,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_naive": {
+          "base_acc": 0.6663,
+          "novel_acc": 0.9391,
+          "hm": 0.7795,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8783,
+          "novel_acc": 0.9184,
+          "hm": 0.8979,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8792,
+          "novel_acc": 0.9169,
+          "hm": 0.8976,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "mechanism": {
+        "text_std": 2.6474,
+        "text_mean": 17.925,
+        "vis_std": 0.102,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0385,
+        "gate_base_text_weight_mean": 0.8613,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 3,
+      "n_base": 50,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8106,
+          "novel_acc": 0.9229,
+          "hm": 0.8631,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "vis_probe": {
+          "base_acc": 0.9323,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "naive": {
+          "base_acc": 0.8394,
+          "novel_acc": 0.9165,
+          "hm": 0.8763,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "cal_only": {
+          "base_acc": 0.9393,
+          "novel_acc": 0.2834,
+          "hm": 0.4354,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_naive": {
+          "base_acc": 0.6703,
+          "novel_acc": 0.9391,
+          "hm": 0.7823,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8758,
+          "novel_acc": 0.9169,
+          "hm": 0.8959,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8762,
+          "novel_acc": 0.9162,
+          "hm": 0.8958,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "mechanism": {
+        "text_std": 2.6451,
+        "text_mean": 17.9275,
+        "vis_std": 0.1026,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0388,
+        "gate_base_text_weight_mean": 0.8654,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 4,
+      "n_base": 50,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8127,
+          "novel_acc": 0.9229,
+          "hm": 0.8643,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "vis_probe": {
+          "base_acc": 0.935,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "naive": {
+          "base_acc": 0.8413,
+          "novel_acc": 0.9165,
+          "hm": 0.8773,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "cal_only": {
+          "base_acc": 0.9621,
+          "novel_acc": 0.2698,
+          "hm": 0.4214,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_naive": {
+          "base_acc": 0.6608,
+          "novel_acc": 0.9391,
+          "hm": 0.7757,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.879,
+          "novel_acc": 0.9178,
+          "hm": 0.898,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8792,
+          "novel_acc": 0.9169,
+          "hm": 0.8976,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "mechanism": {
+        "text_std": 2.6452,
+        "text_mean": 17.9274,
+        "vis_std": 0.1023,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0387,
+        "gate_base_text_weight_mean": 0.865,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    }
+  ],
+  "peak_vram_mb": 1236.3,
+  "seconds": 294.0
+}

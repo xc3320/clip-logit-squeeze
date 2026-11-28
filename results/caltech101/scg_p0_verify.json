@@ -1,0 +1,199 @@
+{
+  "dataset": "caltech101",
+  "tag": "p0_verify",
+  "methods": [
+    "clip0",
+    "vis_probe",
+    "naive",
+    "cal_only",
+    "gate_naive",
+    "gate_calibrated",
+    "gate_cal_bal"
+  ],
+  "n_seeds": 1,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.8146,
+        "std": 0.0
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8654,
+        "std": 0.0
+      }
+    },
+    "vis_probe": {
+      "base_acc": {
+        "mean": 0.9412,
+        "std": 0.0
+      },
+      "novel_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "naive": {
+      "base_acc": {
+        "mean": 0.8436,
+        "std": 0.0
+      },
+      "novel_acc": {
+        "mean": 0.9169,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8787,
+        "std": 0.0
+      }
+    },
+    "cal_only": {
+      "base_acc": {
+        "mean": 0.9338,
+        "std": 0.0
+      },
+      "novel_acc": {
+        "mean": 0.2786,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.4292,
+        "std": 0.0
+      }
+    },
+    "gate_naive": {
+      "base_acc": {
+        "mean": 0.6468,
+        "std": 0.0
+      },
+      "novel_acc": {
+        "mean": 0.9394,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.7661,
+        "std": 0.0
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.8807,
+        "std": 0.0
+      },
+      "novel_acc": {
+        "mean": 0.9175,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8987,
+        "std": 0.0
+      }
+    },
+    "gate_cal_bal": {
+      "base_acc": {
+        "mean": 0.8807,
+        "std": 0.0
+      },
+      "novel_acc": {
+        "mean": 0.9172,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8985,
+        "std": 0.0
+      }
+    }
+  },
+  "mechanism": {
+    "text_std": 2.6448,
+    "text_mean": 17.9297,
+    "vis_std": 0.1022,
+    "vis_mean": 0.0,
+    "vis_to_text_std_ratio": 0.0386,
+    "gate_base_text_weight_mean": 0.8621,
+    "gate_base_text_weight_min": 0.2954,
+    "rel_min": 0.0,
+    "rel_max": 1.0
+  },
+  "per_seed": [
+    {
+      "dataset": "caltech101",
+      "seed": 0,
+      "n_base": 50,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8146,
+          "novel_acc": 0.9229,
+          "hm": 0.8654,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "vis_probe": {
+          "base_acc": 0.9412,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "naive": {
+          "base_acc": 0.8436,
+          "novel_acc": 0.9169,
+          "hm": 0.8787,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "cal_only": {
+          "base_acc": 0.9338,
+          "novel_acc": 0.2786,
+          "hm": 0.4292,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_naive": {
+          "base_acc": 0.6468,
+          "novel_acc": 0.9394,
+          "hm": 0.7661,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8807,
+          "novel_acc": 0.9175,
+          "hm": 0.8987,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8807,
+          "novel_acc": 0.9172,
+          "hm": 0.8985,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "mechanism": {
+        "text_std": 2.6448,
+        "text_mean": 17.9297,
+        "vis_std": 0.1022,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0386,
+        "gate_base_text_weight_mean": 0.8621,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    }
+  ],
+  "peak_vram_mb": 1228.2,
+  "seconds": 60.8
+}

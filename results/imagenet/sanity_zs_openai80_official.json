@@ -1,0 +1,11 @@
+{
+  "top1": 0.6831,
+  "correct": 34155,
+  "total": 50000,
+  "classes": 1000,
+  "max_per_class": 50,
+  "templates": "openai80",
+  "class_names": "official",
+  "reference": 0.6832,
+  "verdict": "PASS"
+}

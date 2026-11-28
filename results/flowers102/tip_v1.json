@@ -1,0 +1,571 @@
+{
+  "dataset": "flowers102",
+  "tag": "v1",
+  "methods": [
+    "clip0",
+    "tip_raw",
+    "tip_raw_a1",
+    "tip_cal",
+    "scg_vis",
+    "tip_scg"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.7242,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.6354,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6769,
+        "std": 0.0009
+      },
+      "squeeze_rate": {
+        "mean": 0.1672,
+        "std": 0.0
+      }
+    },
+    "tip_raw": {
+      "base_acc": {
+        "mean": 0.9452,
+        "std": 0.0058
+      },
+      "novel_acc": {
+        "mean": 0.0081,
+        "std": 0.0006
+      },
+      "hm": {
+        "mean": 0.0161,
+        "std": 0.0011
+      },
+      "squeeze_rate": {
+        "mean": 0.9918,
+        "std": 0.0006
+      }
+    },
+    "tip_raw_a1": {
+      "base_acc": {
+        "mean": 0.8521,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.5093,
+        "std": 0.002
+      },
+      "hm": {
+        "mean": 0.6375,
+        "std": 0.0013
+      },
+      "squeeze_rate": {
+        "mean": 0.3951,
+        "std": 0.0029
+      }
+    },
+    "tip_cal": {
+      "base_acc": {
+        "mean": 0.9527,
+        "std": 0.0059
+      },
+      "novel_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "squeeze_rate": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "scg_vis": {
+      "base_acc": {
+        "mean": 0.9121,
+        "std": 0.0057
+      },
+      "novel_acc": {
+        "mean": 0.6014,
+        "std": 0.0041
+      },
+      "hm": {
+        "mean": 0.7249,
+        "std": 0.0044
+      },
+      "squeeze_rate": {
+        "mean": 0.2358,
+        "std": 0.0049
+      }
+    },
+    "tip_scg": {
+      "base_acc": {
+        "mean": 0.9386,
+        "std": 0.0047
+      },
+      "novel_acc": {
+        "mean": 0.5561,
+        "std": 0.0056
+      },
+      "hm": {
+        "mean": 0.6983,
+        "std": 0.0044
+      },
+      "squeeze_rate": {
+        "mean": 0.3015,
+        "std": 0.0064
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "dataset": "flowers102",
+      "seed": 0,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.9069,
+      "n_base": 51,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7241,
+          "novel_acc": 0.6354,
+          "hm": 0.6769,
+          "squeeze_rate": 0.1672,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw": {
+          "base_acc": 0.9368,
+          "novel_acc": 0.0077,
+          "hm": 0.0153,
+          "squeeze_rate": 0.992,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8505,
+          "novel_acc": 0.5098,
+          "hm": 0.6375,
+          "squeeze_rate": 0.3958,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_cal": {
+          "base_acc": 0.9452,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "scg_vis": {
+          "base_acc": 0.9194,
+          "novel_acc": 0.6059,
+          "hm": 0.7304,
+          "squeeze_rate": 0.2288,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_scg": {
+          "base_acc": 0.9401,
+          "novel_acc": 0.5639,
+          "hm": 0.705,
+          "squeeze_rate": 0.2916,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.7941,
+        "a0.5_b4.0": 0.8002,
+        "a1.0_b4.0": 0.815,
+        "a2.0_b4.0": 0.8284,
+        "a4.0_b4.0": 0.8529,
+        "a8.0_b4.0": 0.8358,
+        "a16.0_b4.0": 0.7978,
+        "a0.25_b8.0": 0.7966,
+        "a0.5_b8.0": 0.8113,
+        "a1.0_b8.0": 0.8346,
+        "a2.0_b8.0": 0.8689,
+        "a4.0_b8.0": 0.886,
+        "a8.0_b8.0": 0.875,
+        "a16.0_b8.0": 0.8725,
+        "a0.25_b16.0": 0.799,
+        "a0.5_b16.0": 0.81,
+        "a1.0_b16.0": 0.8284,
+        "a2.0_b16.0": 0.8652,
+        "a4.0_b16.0": 0.8873,
+        "a8.0_b16.0": 0.902,
+        "a16.0_b16.0": 0.9069,
+        "a0.25_b32.0": 0.7843,
+        "a0.5_b32.0": 0.799,
+        "a1.0_b32.0": 0.8076,
+        "a2.0_b32.0": 0.8297,
+        "a4.0_b32.0": 0.8591,
+        "a8.0_b32.0": 0.886,
+        "a16.0_b32.0": 0.8971
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 1,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.8958,
+      "n_base": 51,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7225,
+          "novel_acc": 0.6354,
+          "hm": 0.6761,
+          "squeeze_rate": 0.1672,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw": {
+          "base_acc": 0.9455,
+          "novel_acc": 0.0082,
+          "hm": 0.0163,
+          "squeeze_rate": 0.9918,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8492,
+          "novel_acc": 0.5122,
+          "hm": 0.639,
+          "squeeze_rate": 0.3897,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_cal": {
+          "base_acc": 0.951,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "scg_vis": {
+          "base_acc": 0.912,
+          "novel_acc": 0.6056,
+          "hm": 0.7279,
+          "squeeze_rate": 0.2372,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_scg": {
+          "base_acc": 0.9323,
+          "novel_acc": 0.5604,
+          "hm": 0.7,
+          "squeeze_rate": 0.3023,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.7843,
+        "a0.5_b4.0": 0.7966,
+        "a1.0_b4.0": 0.8027,
+        "a2.0_b4.0": 0.8088,
+        "a4.0_b4.0": 0.8211,
+        "a8.0_b4.0": 0.8199,
+        "a16.0_b4.0": 0.8027,
+        "a0.25_b8.0": 0.7966,
+        "a0.5_b8.0": 0.8039,
+        "a1.0_b8.0": 0.8235,
+        "a2.0_b8.0": 0.8382,
+        "a4.0_b8.0": 0.8578,
+        "a8.0_b8.0": 0.864,
+        "a16.0_b8.0": 0.8664,
+        "a0.25_b16.0": 0.7953,
+        "a0.5_b16.0": 0.8076,
+        "a1.0_b16.0": 0.8235,
+        "a2.0_b16.0": 0.8468,
+        "a4.0_b16.0": 0.8664,
+        "a8.0_b16.0": 0.8873,
+        "a16.0_b16.0": 0.8958,
+        "a0.25_b32.0": 0.7806,
+        "a0.5_b32.0": 0.788,
+        "a1.0_b32.0": 0.8015,
+        "a2.0_b32.0": 0.8235,
+        "a4.0_b32.0": 0.8517,
+        "a8.0_b32.0": 0.8676,
+        "a16.0_b32.0": 0.8775
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 2,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.9228,
+      "n_base": 51,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7251,
+          "novel_acc": 0.6354,
+          "hm": 0.6773,
+          "squeeze_rate": 0.1672,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw": {
+          "base_acc": 0.941,
+          "novel_acc": 0.0075,
+          "hm": 0.0149,
+          "squeeze_rate": 0.9925,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8537,
+          "novel_acc": 0.5103,
+          "hm": 0.6388,
+          "squeeze_rate": 0.3946,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_cal": {
+          "base_acc": 0.9481,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "scg_vis": {
+          "base_acc": 0.9036,
+          "novel_acc": 0.5948,
+          "hm": 0.7174,
+          "squeeze_rate": 0.244,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_scg": {
+          "base_acc": 0.9346,
+          "novel_acc": 0.5489,
+          "hm": 0.6916,
+          "squeeze_rate": 0.3115,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.7831,
+        "a0.5_b4.0": 0.7917,
+        "a1.0_b4.0": 0.8051,
+        "a2.0_b4.0": 0.8284,
+        "a4.0_b4.0": 0.8529,
+        "a8.0_b4.0": 0.8346,
+        "a16.0_b4.0": 0.8223,
+        "a0.25_b8.0": 0.788,
+        "a0.5_b8.0": 0.8076,
+        "a1.0_b8.0": 0.8272,
+        "a2.0_b8.0": 0.8738,
+        "a4.0_b8.0": 0.8873,
+        "a8.0_b8.0": 0.8836,
+        "a16.0_b8.0": 0.886,
+        "a0.25_b16.0": 0.7868,
+        "a0.5_b16.0": 0.8076,
+        "a1.0_b16.0": 0.8272,
+        "a2.0_b16.0": 0.8676,
+        "a4.0_b16.0": 0.8995,
+        "a8.0_b16.0": 0.9093,
+        "a16.0_b16.0": 0.9228,
+        "a0.25_b32.0": 0.7757,
+        "a0.5_b32.0": 0.7831,
+        "a1.0_b32.0": 0.7966,
+        "a2.0_b32.0": 0.8211,
+        "a4.0_b32.0": 0.8578,
+        "a8.0_b32.0": 0.8909,
+        "a16.0_b32.0": 0.9167
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 3,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.9044,
+      "n_base": 51,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7219,
+          "novel_acc": 0.6354,
+          "hm": 0.6759,
+          "squeeze_rate": 0.1672,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw": {
+          "base_acc": 0.9523,
+          "novel_acc": 0.008,
+          "hm": 0.0158,
+          "squeeze_rate": 0.992,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8547,
+          "novel_acc": 0.507,
+          "hm": 0.6365,
+          "squeeze_rate": 0.3979,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_cal": {
+          "base_acc": 0.96,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "scg_vis": {
+          "base_acc": 0.9085,
+          "novel_acc": 0.6016,
+          "hm": 0.7239,
+          "squeeze_rate": 0.234,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_scg": {
+          "base_acc": 0.9404,
+          "novel_acc": 0.556,
+          "hm": 0.6988,
+          "squeeze_rate": 0.3028,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.7953,
+        "a0.5_b4.0": 0.7978,
+        "a1.0_b4.0": 0.8015,
+        "a2.0_b4.0": 0.8113,
+        "a4.0_b4.0": 0.8333,
+        "a8.0_b4.0": 0.8199,
+        "a16.0_b4.0": 0.8076,
+        "a0.25_b8.0": 0.7978,
+        "a0.5_b8.0": 0.8039,
+        "a1.0_b8.0": 0.8223,
+        "a2.0_b8.0": 0.8603,
+        "a4.0_b8.0": 0.8701,
+        "a8.0_b8.0": 0.8713,
+        "a16.0_b8.0": 0.8701,
+        "a0.25_b16.0": 0.7966,
+        "a0.5_b16.0": 0.8064,
+        "a1.0_b16.0": 0.8235,
+        "a2.0_b16.0": 0.8627,
+        "a4.0_b16.0": 0.8836,
+        "a8.0_b16.0": 0.8958,
+        "a16.0_b16.0": 0.9044,
+        "a0.25_b32.0": 0.7929,
+        "a0.5_b32.0": 0.7953,
+        "a1.0_b32.0": 0.8002,
+        "a2.0_b32.0": 0.8235,
+        "a4.0_b32.0": 0.8542,
+        "a8.0_b32.0": 0.8811,
+        "a16.0_b32.0": 0.8897
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 4,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.913,
+      "n_base": 51,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7274,
+          "novel_acc": 0.6354,
+          "hm": 0.6783,
+          "squeeze_rate": 0.1672,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw": {
+          "base_acc": 0.9504,
+          "novel_acc": 0.0091,
+          "hm": 0.0181,
+          "squeeze_rate": 0.9906,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8524,
+          "novel_acc": 0.507,
+          "hm": 0.6358,
+          "squeeze_rate": 0.3974,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_cal": {
+          "base_acc": 0.9591,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "scg_vis": {
+          "base_acc": 0.9172,
+          "novel_acc": 0.5993,
+          "hm": 0.7249,
+          "squeeze_rate": 0.2351,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "tip_scg": {
+          "base_acc": 0.9455,
+          "novel_acc": 0.5511,
+          "hm": 0.6963,
+          "squeeze_rate": 0.2995,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.777,
+        "a0.5_b4.0": 0.7831,
+        "a1.0_b4.0": 0.7892,
+        "a2.0_b4.0": 0.8064,
+        "a4.0_b4.0": 0.8358,
+        "a8.0_b4.0": 0.8248,
+        "a16.0_b4.0": 0.8125,
+        "a0.25_b8.0": 0.7831,
+        "a0.5_b8.0": 0.7904,
+        "a1.0_b8.0": 0.815,
+        "a2.0_b8.0": 0.8431,
+        "a4.0_b8.0": 0.8775,
+        "a8.0_b8.0": 0.8873,
+        "a16.0_b8.0": 0.8836,
+        "a0.25_b16.0": 0.7831,
+        "a0.5_b16.0": 0.7953,
+        "a1.0_b16.0": 0.8137,
+        "a2.0_b16.0": 0.8542,
+        "a4.0_b16.0": 0.8848,
+        "a8.0_b16.0": 0.8995,
+        "a16.0_b16.0": 0.913,
+        "a0.25_b32.0": 0.7794,
+        "a0.5_b32.0": 0.7843,
+        "a1.0_b32.0": 0.7917,
+        "a2.0_b32.0": 0.8113,
+        "a4.0_b32.0": 0.8444,
+        "a8.0_b32.0": 0.8701,
+        "a16.0_b32.0": 0.8897
+      }
+    }
+  ],
+  "seconds": 734.8
+}

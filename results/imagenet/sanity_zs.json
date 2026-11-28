@@ -1,0 +1,9 @@
+{
+  "top1": 0.63846,
+  "correct": 31923,
+  "total": 50000,
+  "classes": 1000,
+  "max_per_class": 50,
+  "reference": 0.683,
+  "verdict": "FAIL"
+}

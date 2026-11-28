@@ -1,0 +1,479 @@
+{
+  "dataset": "oxfordpets",
+  "tag": "p0_oxfordpets5",
+  "methods": [
+    "clip0",
+    "vis_probe",
+    "naive",
+    "cal_only",
+    "gate_naive",
+    "gate_calibrated",
+    "gate_cal_bal"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.7944,
+        "std": 0.0025
+      },
+      "novel_acc": {
+        "mean": 0.8955,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8419,
+        "std": 0.0014
+      }
+    },
+    "vis_probe": {
+      "base_acc": {
+        "mean": 0.8326,
+        "std": 0.0085
+      },
+      "novel_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "naive": {
+      "base_acc": {
+        "mean": 0.8196,
+        "std": 0.0021
+      },
+      "novel_acc": {
+        "mean": 0.8599,
+        "std": 0.0014
+      },
+      "hm": {
+        "mean": 0.8393,
+        "std": 0.0011
+      }
+    },
+    "cal_only": {
+      "base_acc": {
+        "mean": 0.868,
+        "std": 0.0065
+      },
+      "novel_acc": {
+        "mean": 0.0611,
+        "std": 0.0038
+      },
+      "hm": {
+        "mean": 0.1142,
+        "std": 0.0067
+      }
+    },
+    "gate_naive": {
+      "base_acc": {
+        "mean": 0.4528,
+        "std": 0.0171
+      },
+      "novel_acc": {
+        "mean": 0.9545,
+        "std": 0.0006
+      },
+      "hm": {
+        "mean": 0.614,
+        "std": 0.0154
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.8748,
+        "std": 0.0055
+      },
+      "novel_acc": {
+        "mean": 0.8812,
+        "std": 0.0015
+      },
+      "hm": {
+        "mean": 0.878,
+        "std": 0.0025
+      }
+    },
+    "gate_cal_bal": {
+      "base_acc": {
+        "mean": 0.8739,
+        "std": 0.008
+      },
+      "novel_acc": {
+        "mean": 0.8917,
+        "std": 0.0017
+      },
+      "hm": {
+        "mean": 0.8827,
+        "std": 0.0037
+      }
+    }
+  },
+  "mechanism": {
+    "text_std": 4.5786,
+    "text_mean": 20.3841,
+    "vis_std": 0.204,
+    "vis_mean": 0.0,
+    "vis_to_text_std_ratio": 0.0446,
+    "gate_base_text_weight_mean": 0.8173,
+    "gate_base_text_weight_min": 0.2954,
+    "rel_min": 0.0,
+    "rel_max": 1.0
+  },
+  "per_seed": [
+    {
+      "dataset": "oxfordpets",
+      "seed": 0,
+      "n_base": 18,
+      "n_novel": 19,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7969,
+          "novel_acc": 0.8955,
+          "hm": 0.8433,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "vis_probe": {
+          "base_acc": 0.831,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "naive": {
+          "base_acc": 0.8203,
+          "novel_acc": 0.8617,
+          "hm": 0.8405,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "cal_only": {
+          "base_acc": 0.8717,
+          "novel_acc": 0.0559,
+          "hm": 0.1051,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_naive": {
+          "base_acc": 0.483,
+          "novel_acc": 0.9536,
+          "hm": 0.6412,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8811,
+          "novel_acc": 0.8807,
+          "hm": 0.8809,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8811,
+          "novel_acc": 0.8929,
+          "hm": 0.8869,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      },
+      "mechanism": {
+        "text_std": 4.5808,
+        "text_mean": 20.3944,
+        "vis_std": 0.203,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0443,
+        "gate_base_text_weight_mean": 0.8144,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 1,
+      "n_base": 18,
+      "n_novel": 19,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7943,
+          "novel_acc": 0.8955,
+          "hm": 0.8419,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "vis_probe": {
+          "base_acc": 0.833,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "naive": {
+          "base_acc": 0.8216,
+          "novel_acc": 0.8602,
+          "hm": 0.8405,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "cal_only": {
+          "base_acc": 0.8704,
+          "novel_acc": 0.0675,
+          "hm": 0.1254,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_naive": {
+          "base_acc": 0.4603,
+          "novel_acc": 0.9541,
+          "hm": 0.621,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8677,
+          "novel_acc": 0.8823,
+          "hm": 0.875,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8644,
+          "novel_acc": 0.8934,
+          "hm": 0.8787,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      },
+      "mechanism": {
+        "text_std": 4.5765,
+        "text_mean": 20.3864,
+        "vis_std": 0.2035,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0445,
+        "gate_base_text_weight_mean": 0.8208,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 2,
+      "n_base": 18,
+      "n_novel": 19,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "vis_probe": {
+          "base_acc": 0.8176,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "naive": {
+          "base_acc": 0.8163,
+          "novel_acc": 0.8612,
+          "hm": 0.8382,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "cal_only": {
+          "base_acc": 0.8557,
+          "novel_acc": 0.0612,
+          "hm": 0.1143,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_naive": {
+          "base_acc": 0.4375,
+          "novel_acc": 0.9551,
+          "hm": 0.6002,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8691,
+          "novel_acc": 0.8823,
+          "hm": 0.8756,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8637,
+          "novel_acc": 0.8923,
+          "hm": 0.8778,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      },
+      "mechanism": {
+        "text_std": 4.5802,
+        "text_mean": 20.384,
+        "vis_std": 0.2037,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0445,
+        "gate_base_text_weight_mean": 0.8129,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 3,
+      "n_base": 18,
+      "n_novel": 19,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7896,
+          "novel_acc": 0.8955,
+          "hm": 0.8392,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "vis_probe": {
+          "base_acc": 0.8397,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "naive": {
+          "base_acc": 0.8183,
+          "novel_acc": 0.8586,
+          "hm": 0.838,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "cal_only": {
+          "base_acc": 0.8744,
+          "novel_acc": 0.0591,
+          "hm": 0.1107,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_naive": {
+          "base_acc": 0.4415,
+          "novel_acc": 0.9546,
+          "hm": 0.6038,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8764,
+          "novel_acc": 0.8786,
+          "hm": 0.8775,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8798,
+          "novel_acc": 0.8887,
+          "hm": 0.8842,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      },
+      "mechanism": {
+        "text_std": 4.5804,
+        "text_mean": 20.377,
+        "vis_std": 0.2044,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0446,
+        "gate_base_text_weight_mean": 0.823,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 4,
+      "n_base": 18,
+      "n_novel": 19,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "vis_probe": {
+          "base_acc": 0.8417,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "naive": {
+          "base_acc": 0.8216,
+          "novel_acc": 0.858,
+          "hm": 0.8395,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "cal_only": {
+          "base_acc": 0.8677,
+          "novel_acc": 0.0617,
+          "hm": 0.1153,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_naive": {
+          "base_acc": 0.4415,
+          "novel_acc": 0.9551,
+          "hm": 0.6039,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8798,
+          "novel_acc": 0.8823,
+          "hm": 0.881,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.8804,
+          "novel_acc": 0.8913,
+          "hm": 0.8858,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      },
+      "mechanism": {
+        "text_std": 4.5752,
+        "text_mean": 20.3787,
+        "vis_std": 0.2053,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0449,
+        "gate_base_text_weight_mean": 0.8155,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    }
+  ],
+  "peak_vram_mb": 1226.1,
+  "seconds": 131.3
+}

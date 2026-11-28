@@ -1,0 +1,483 @@
+{
+  "dataset": "caltech101",
+  "tag": "p0_decouple_verify",
+  "methods": [
+    "clip0",
+    "gate_calibrated",
+    "decouple_scg",
+    "decouple_naive",
+    "decouple_fulltext",
+    "decouple_auto_disagree",
+    "decouple_auto_b2n"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.812,
+        "std": 0.0016
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8639,
+        "std": 0.0009
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.8791,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.9177,
+        "std": 0.0005
+      },
+      "hm": {
+        "mean": 0.898,
+        "std": 0.0012
+      }
+    },
+    "decouple_scg": {
+      "base_acc": {
+        "mean": 0.8791,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.9004,
+        "std": 0.001
+      }
+    },
+    "decouple_naive": {
+      "base_acc": {
+        "mean": 0.6627,
+        "std": 0.0086
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.7715,
+        "std": 0.0059
+      }
+    },
+    "decouple_fulltext": {
+      "base_acc": {
+        "mean": 0.812,
+        "std": 0.0016
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8639,
+        "std": 0.0009
+      }
+    },
+    "decouple_auto_disagree": {
+      "base_acc": {
+        "mean": 0.812,
+        "std": 0.0016
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8639,
+        "std": 0.0009
+      }
+    },
+    "decouple_auto_b2n": {
+      "base_acc": {
+        "mean": 0.8634,
+        "std": 0.0022
+      },
+      "novel_acc": {
+        "mean": 0.9233,
+        "std": 0.0001
+      },
+      "hm": {
+        "mean": 0.8923,
+        "std": 0.0013
+      }
+    }
+  },
+  "test_sampling": "全量测试集",
+  "n_test_samples_per_seed": [
+    7877,
+    7877,
+    7877,
+    7877,
+    7877
+  ],
+  "novel_squeezed_ratio": {
+    "mean": 0.0302,
+    "per_seed": [
+      0.0305,
+      0.0298,
+      0.0292,
+      0.0308,
+      0.0305
+    ]
+  },
+  "auto_diag": {
+    "disagree_rate": 0.112,
+    "squeeze_dir_rate": 0.0216,
+    "disagree_on_novel_rate": 0.0028,
+    "squeeze_dir_precision": 0.1188
+  },
+  "per_seed": [
+    {
+      "dataset": "caltech101",
+      "seed": 0,
+      "n_base": 50,
+      "n_novel": 51,
+      "n_test_samples": 7877,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0305,
+      "novel_pred_as_base": 96,
+      "novel_total": 3151,
+      "auto_diag": {
+        "disagree_rate": 0.1124,
+        "squeeze_dir_rate": 0.0217,
+        "disagree_on_novel_rate": 0.0029,
+        "squeeze_dir_precision": 0.1228
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8146,
+          "novel_acc": 0.9229,
+          "hm": 0.8654,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8807,
+          "novel_acc": 0.9175,
+          "hm": 0.8987,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_scg": {
+          "base_acc": 0.8807,
+          "novel_acc": 0.9229,
+          "hm": 0.9013,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_naive": {
+          "base_acc": 0.6468,
+          "novel_acc": 0.9229,
+          "hm": 0.7606,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.8146,
+          "novel_acc": 0.9229,
+          "hm": 0.8654,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.8146,
+          "novel_acc": 0.9229,
+          "hm": 0.8654,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.8652,
+          "novel_acc": 0.9232,
+          "hm": 0.8933,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 1,
+      "n_base": 50,
+      "n_novel": 51,
+      "n_test_samples": 7877,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0298,
+      "novel_pred_as_base": 94,
+      "novel_total": 3151,
+      "auto_diag": {
+        "disagree_rate": 0.1098,
+        "squeeze_dir_rate": 0.0211,
+        "disagree_on_novel_rate": 0.003,
+        "squeeze_dir_precision": 0.1205
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8102,
+          "novel_acc": 0.9229,
+          "hm": 0.8629,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8815,
+          "novel_acc": 0.9181,
+          "hm": 0.8994,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_scg": {
+          "base_acc": 0.8815,
+          "novel_acc": 0.9229,
+          "hm": 0.9017,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_naive": {
+          "base_acc": 0.6695,
+          "novel_acc": 0.9229,
+          "hm": 0.776,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.8102,
+          "novel_acc": 0.9229,
+          "hm": 0.8629,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.8102,
+          "novel_acc": 0.9229,
+          "hm": 0.8629,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.8663,
+          "novel_acc": 0.9235,
+          "hm": 0.894,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 2,
+      "n_base": 50,
+      "n_novel": 51,
+      "n_test_samples": 7877,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0292,
+      "novel_pred_as_base": 92,
+      "novel_total": 3151,
+      "auto_diag": {
+        "disagree_rate": 0.1121,
+        "squeeze_dir_rate": 0.0215,
+        "disagree_on_novel_rate": 0.0024,
+        "squeeze_dir_precision": 0.1006
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8117,
+          "novel_acc": 0.9229,
+          "hm": 0.8637,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8783,
+          "novel_acc": 0.9184,
+          "hm": 0.8979,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_scg": {
+          "base_acc": 0.8783,
+          "novel_acc": 0.9229,
+          "hm": 0.9001,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_naive": {
+          "base_acc": 0.6663,
+          "novel_acc": 0.9229,
+          "hm": 0.7739,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.8117,
+          "novel_acc": 0.9229,
+          "hm": 0.8637,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.8117,
+          "novel_acc": 0.9229,
+          "hm": 0.8637,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.8625,
+          "novel_acc": 0.9232,
+          "hm": 0.8918,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 3,
+      "n_base": 50,
+      "n_novel": 51,
+      "n_test_samples": 7877,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0308,
+      "novel_pred_as_base": 97,
+      "novel_total": 3151,
+      "auto_diag": {
+        "disagree_rate": 0.113,
+        "squeeze_dir_rate": 0.0217,
+        "disagree_on_novel_rate": 0.003,
+        "squeeze_dir_precision": 0.1287
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8106,
+          "novel_acc": 0.9229,
+          "hm": 0.8631,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8758,
+          "novel_acc": 0.9169,
+          "hm": 0.8959,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_scg": {
+          "base_acc": 0.8758,
+          "novel_acc": 0.9229,
+          "hm": 0.8987,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_naive": {
+          "base_acc": 0.6703,
+          "novel_acc": 0.9229,
+          "hm": 0.7766,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.8106,
+          "novel_acc": 0.9229,
+          "hm": 0.8631,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.8106,
+          "novel_acc": 0.9229,
+          "hm": 0.8631,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.8599,
+          "novel_acc": 0.9232,
+          "hm": 0.8904,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 4,
+      "n_base": 50,
+      "n_novel": 51,
+      "n_test_samples": 7877,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0305,
+      "novel_pred_as_base": 96,
+      "novel_total": 3151,
+      "auto_diag": {
+        "disagree_rate": 0.1126,
+        "squeeze_dir_rate": 0.022,
+        "disagree_on_novel_rate": 0.0029,
+        "squeeze_dir_precision": 0.1214
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8127,
+          "novel_acc": 0.9229,
+          "hm": 0.8643,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "gate_calibrated": {
+          "base_acc": 0.879,
+          "novel_acc": 0.9178,
+          "hm": 0.898,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_scg": {
+          "base_acc": 0.879,
+          "novel_acc": 0.9229,
+          "hm": 0.9004,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_naive": {
+          "base_acc": 0.6608,
+          "novel_acc": 0.9229,
+          "hm": 0.7702,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.8127,
+          "novel_acc": 0.9229,
+          "hm": 0.8643,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.8127,
+          "novel_acc": 0.9229,
+          "hm": 0.8643,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.8629,
+          "novel_acc": 0.9232,
+          "hm": 0.892,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      }
+    }
+  ],
+  "peak_vram_mb": 1236.3,
+  "seconds": 297.4,
+  "protocol_note": "decouple_* 依赖 base-to-novel 标准协议下已知测试样本 base/novel 身份；非无监督自动分流。MMRL(CVPR2025) trainers/mmrl.py L419-424 同款做法。"
+}

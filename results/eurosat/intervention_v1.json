@@ -1,0 +1,346 @@
+{
+  "dataset": "eurosat",
+  "tag": "v1",
+  "scales": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "0.0": {
+      "base_acc": 0.4426,
+      "novel_acc": 0.3455,
+      "hm": 0.3881,
+      "squeeze_rate": 0.5512
+    },
+    "0.25": {
+      "base_acc": 0.5214,
+      "novel_acc": 0.3343,
+      "hm": 0.4074,
+      "squeeze_rate": 0.5756
+    },
+    "0.5": {
+      "base_acc": 0.579,
+      "novel_acc": 0.3263,
+      "hm": 0.4174,
+      "squeeze_rate": 0.5935
+    },
+    "1.0": {
+      "base_acc": 0.6712,
+      "novel_acc": 0.3115,
+      "hm": 0.4255,
+      "squeeze_rate": 0.6242
+    },
+    "2.0": {
+      "base_acc": 0.8193,
+      "novel_acc": 0.2644,
+      "hm": 0.3996,
+      "squeeze_rate": 0.7044
+    },
+    "4.0": {
+      "base_acc": 0.8893,
+      "novel_acc": 0.1321,
+      "hm": 0.2298,
+      "squeeze_rate": 0.8559
+    },
+    "8.0": {
+      "base_acc": 0.8995,
+      "novel_acc": 0.0197,
+      "hm": 0.0386,
+      "squeeze_rate": 0.9785
+    }
+  },
+  "per_seed": [
+    {
+      "dataset": "eurosat",
+      "seed": 0,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.4425,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "squeeze_rate": 0.5512
+        },
+        "0.25": {
+          "base_acc": 0.5177,
+          "novel_acc": 0.3338,
+          "hm": 0.4059,
+          "squeeze_rate": 0.5634
+        },
+        "0.5": {
+          "base_acc": 0.5746,
+          "novel_acc": 0.3265,
+          "hm": 0.4164,
+          "squeeze_rate": 0.5693
+        },
+        "1.0": {
+          "base_acc": 0.67,
+          "novel_acc": 0.3131,
+          "hm": 0.4267,
+          "squeeze_rate": 0.5932
+        },
+        "2.0": {
+          "base_acc": 0.8337,
+          "novel_acc": 0.2695,
+          "hm": 0.4074,
+          "squeeze_rate": 0.702
+        },
+        "4.0": {
+          "base_acc": 0.8821,
+          "novel_acc": 0.1474,
+          "hm": 0.2526,
+          "squeeze_rate": 0.8425
+        },
+        "8.0": {
+          "base_acc": 0.8866,
+          "novel_acc": 0.0224,
+          "hm": 0.0437,
+          "squeeze_rate": 0.9758
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 1,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.4429,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "squeeze_rate": 0.5512
+        },
+        "0.25": {
+          "base_acc": 0.5182,
+          "novel_acc": 0.3353,
+          "hm": 0.4072,
+          "squeeze_rate": 0.5828
+        },
+        "0.5": {
+          "base_acc": 0.5739,
+          "novel_acc": 0.3277,
+          "hm": 0.4172,
+          "squeeze_rate": 0.6059
+        },
+        "1.0": {
+          "base_acc": 0.6537,
+          "novel_acc": 0.3136,
+          "hm": 0.4239,
+          "squeeze_rate": 0.6366
+        },
+        "2.0": {
+          "base_acc": 0.7656,
+          "novel_acc": 0.2685,
+          "hm": 0.3976,
+          "squeeze_rate": 0.6976
+        },
+        "4.0": {
+          "base_acc": 0.8851,
+          "novel_acc": 0.135,
+          "hm": 0.2343,
+          "squeeze_rate": 0.8486
+        },
+        "8.0": {
+          "base_acc": 0.9111,
+          "novel_acc": 0.0196,
+          "hm": 0.0384,
+          "squeeze_rate": 0.9778
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 2,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.4427,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "squeeze_rate": 0.5512
+        },
+        "0.25": {
+          "base_acc": 0.5266,
+          "novel_acc": 0.3335,
+          "hm": 0.4084,
+          "squeeze_rate": 0.5758
+        },
+        "0.5": {
+          "base_acc": 0.5848,
+          "novel_acc": 0.3249,
+          "hm": 0.4177,
+          "squeeze_rate": 0.5958
+        },
+        "1.0": {
+          "base_acc": 0.6894,
+          "novel_acc": 0.3087,
+          "hm": 0.4264,
+          "squeeze_rate": 0.6283
+        },
+        "2.0": {
+          "base_acc": 0.8474,
+          "novel_acc": 0.2578,
+          "hm": 0.3953,
+          "squeeze_rate": 0.7107
+        },
+        "4.0": {
+          "base_acc": 0.895,
+          "novel_acc": 0.1239,
+          "hm": 0.2177,
+          "squeeze_rate": 0.8662
+        },
+        "8.0": {
+          "base_acc": 0.8984,
+          "novel_acc": 0.0156,
+          "hm": 0.0307,
+          "squeeze_rate": 0.9837
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 3,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.4421,
+          "novel_acc": 0.3455,
+          "hm": 0.3879,
+          "squeeze_rate": 0.5512
+        },
+        "0.25": {
+          "base_acc": 0.5243,
+          "novel_acc": 0.3335,
+          "hm": 0.4077,
+          "squeeze_rate": 0.5811
+        },
+        "0.5": {
+          "base_acc": 0.5822,
+          "novel_acc": 0.3249,
+          "hm": 0.4171,
+          "squeeze_rate": 0.6024
+        },
+        "1.0": {
+          "base_acc": 0.6731,
+          "novel_acc": 0.3093,
+          "hm": 0.4238,
+          "squeeze_rate": 0.6376
+        },
+        "2.0": {
+          "base_acc": 0.8286,
+          "novel_acc": 0.2645,
+          "hm": 0.401,
+          "squeeze_rate": 0.7062
+        },
+        "4.0": {
+          "base_acc": 0.8901,
+          "novel_acc": 0.1377,
+          "hm": 0.2385,
+          "squeeze_rate": 0.8521
+        },
+        "8.0": {
+          "base_acc": 0.8954,
+          "novel_acc": 0.0215,
+          "hm": 0.0421,
+          "squeeze_rate": 0.9771
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 4,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.443,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "squeeze_rate": 0.5512
+        },
+        "0.25": {
+          "base_acc": 0.5203,
+          "novel_acc": 0.3354,
+          "hm": 0.4079,
+          "squeeze_rate": 0.5751
+        },
+        "0.5": {
+          "base_acc": 0.5794,
+          "novel_acc": 0.3275,
+          "hm": 0.4185,
+          "squeeze_rate": 0.5942
+        },
+        "1.0": {
+          "base_acc": 0.67,
+          "novel_acc": 0.313,
+          "hm": 0.4267,
+          "squeeze_rate": 0.6253
+        },
+        "2.0": {
+          "base_acc": 0.821,
+          "novel_acc": 0.2615,
+          "hm": 0.3966,
+          "squeeze_rate": 0.7055
+        },
+        "4.0": {
+          "base_acc": 0.8943,
+          "novel_acc": 0.1163,
+          "hm": 0.2058,
+          "squeeze_rate": 0.87
+        },
+        "8.0": {
+          "base_acc": 0.906,
+          "novel_acc": 0.0194,
+          "hm": 0.038,
+          "squeeze_rate": 0.9782
+        }
+      }
+    }
+  ],
+  "seconds": 892.3
+}

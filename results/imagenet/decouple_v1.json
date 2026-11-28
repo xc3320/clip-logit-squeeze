@@ -1,0 +1,483 @@
+{
+  "dataset": "imagenet",
+  "tag": "v1",
+  "methods": [
+    "clip0",
+    "gate_calibrated",
+    "decouple_scg",
+    "decouple_naive",
+    "decouple_fulltext",
+    "decouple_auto_disagree",
+    "decouple_auto_b2n"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.6466,
+        "std": 0.0015
+      },
+      "novel_acc": {
+        "mean": 0.631,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6387,
+        "std": 0.0008
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.6981,
+        "std": 0.0036
+      },
+      "novel_acc": {
+        "mean": 0.5802,
+        "std": 0.0009
+      },
+      "hm": {
+        "mean": 0.6337,
+        "std": 0.0015
+      }
+    },
+    "decouple_scg": {
+      "base_acc": {
+        "mean": 0.6981,
+        "std": 0.0036
+      },
+      "novel_acc": {
+        "mean": 0.631,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6628,
+        "std": 0.0016
+      }
+    },
+    "decouple_naive": {
+      "base_acc": {
+        "mean": 0.1862,
+        "std": 0.0024
+      },
+      "novel_acc": {
+        "mean": 0.631,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.2875,
+        "std": 0.003
+      }
+    },
+    "decouple_fulltext": {
+      "base_acc": {
+        "mean": 0.6466,
+        "std": 0.0015
+      },
+      "novel_acc": {
+        "mean": 0.631,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6387,
+        "std": 0.0008
+      }
+    },
+    "decouple_auto_disagree": {
+      "base_acc": {
+        "mean": 0.6466,
+        "std": 0.0015
+      },
+      "novel_acc": {
+        "mean": 0.631,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6387,
+        "std": 0.0008
+      }
+    },
+    "decouple_auto_b2n": {
+      "base_acc": {
+        "mean": 0.6517,
+        "std": 0.0032
+      },
+      "novel_acc": {
+        "mean": 0.6418,
+        "std": 0.0004
+      },
+      "hm": {
+        "mean": 0.6467,
+        "std": 0.0017
+      }
+    }
+  },
+  "test_sampling": "全量测试集",
+  "n_test_samples_per_seed": [
+    42000,
+    42000,
+    42000,
+    42000,
+    42000
+  ],
+  "novel_squeezed_ratio": {
+    "mean": 0.2636,
+    "per_seed": [
+      0.2657,
+      0.2624,
+      0.2622,
+      0.2642,
+      0.2635
+    ]
+  },
+  "auto_diag": {
+    "disagree_rate": 0.1807,
+    "squeeze_dir_rate": 0.0906,
+    "disagree_on_novel_rate": 0.098,
+    "squeeze_dir_precision": 0.7042
+  },
+  "per_seed": [
+    {
+      "dataset": "imagenet",
+      "seed": 0,
+      "n_base": 500,
+      "n_novel": 500,
+      "n_test_samples": 42000,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.2657,
+      "novel_pred_as_base": 6643,
+      "novel_total": 25000,
+      "auto_diag": {
+        "disagree_rate": 0.1812,
+        "squeeze_dir_rate": 0.0918,
+        "disagree_on_novel_rate": 0.0987,
+        "squeeze_dir_precision": 0.7058
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6979,
+          "novel_acc": 0.5793,
+          "hm": 0.6331,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6979,
+          "novel_acc": 0.631,
+          "hm": 0.6628,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_naive": {
+          "base_acc": 0.1868,
+          "novel_acc": 0.631,
+          "hm": 0.2882,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.6519,
+          "novel_acc": 0.642,
+          "hm": 0.6469,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 1,
+      "n_base": 500,
+      "n_novel": 500,
+      "n_test_samples": 42000,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.2624,
+      "novel_pred_as_base": 6561,
+      "novel_total": 25000,
+      "auto_diag": {
+        "disagree_rate": 0.1823,
+        "squeeze_dir_rate": 0.0899,
+        "disagree_on_novel_rate": 0.0988,
+        "squeeze_dir_precision": 0.7068
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6479,
+          "novel_acc": 0.631,
+          "hm": 0.6394,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6928,
+          "novel_acc": 0.5814,
+          "hm": 0.6322,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6928,
+          "novel_acc": 0.631,
+          "hm": 0.6604,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_naive": {
+          "base_acc": 0.1856,
+          "novel_acc": 0.631,
+          "hm": 0.2869,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.6479,
+          "novel_acc": 0.631,
+          "hm": 0.6394,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.6479,
+          "novel_acc": 0.631,
+          "hm": 0.6394,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.6471,
+          "novel_acc": 0.6422,
+          "hm": 0.6446,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 2,
+      "n_base": 500,
+      "n_novel": 500,
+      "n_test_samples": 42000,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.2622,
+      "novel_pred_as_base": 6556,
+      "novel_total": 25000,
+      "auto_diag": {
+        "disagree_rate": 0.1791,
+        "squeeze_dir_rate": 0.0901,
+        "disagree_on_novel_rate": 0.0968,
+        "squeeze_dir_precision": 0.7011
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6472,
+          "novel_acc": 0.631,
+          "hm": 0.639,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.7036,
+          "novel_acc": 0.5809,
+          "hm": 0.6364,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_scg": {
+          "base_acc": 0.7036,
+          "novel_acc": 0.631,
+          "hm": 0.6653,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_naive": {
+          "base_acc": 0.189,
+          "novel_acc": 0.631,
+          "hm": 0.2909,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.6472,
+          "novel_acc": 0.631,
+          "hm": 0.639,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.6472,
+          "novel_acc": 0.631,
+          "hm": 0.639,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.6565,
+          "novel_acc": 0.642,
+          "hm": 0.6492,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 3,
+      "n_base": 500,
+      "n_novel": 500,
+      "n_test_samples": 42000,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.2642,
+      "novel_pred_as_base": 6606,
+      "novel_total": 25000,
+      "auto_diag": {
+        "disagree_rate": 0.1794,
+        "squeeze_dir_rate": 0.0903,
+        "disagree_on_novel_rate": 0.097,
+        "squeeze_dir_precision": 0.7031
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6962,
+          "novel_acc": 0.58,
+          "hm": 0.6328,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6962,
+          "novel_acc": 0.631,
+          "hm": 0.662,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_naive": {
+          "base_acc": 0.1876,
+          "novel_acc": 0.631,
+          "hm": 0.2893,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.6496,
+          "novel_acc": 0.6411,
+          "hm": 0.6453,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 4,
+      "n_base": 500,
+      "n_novel": 500,
+      "n_test_samples": 42000,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.2635,
+      "novel_pred_as_base": 6587,
+      "novel_total": 25000,
+      "auto_diag": {
+        "disagree_rate": 0.1815,
+        "squeeze_dir_rate": 0.0909,
+        "disagree_on_novel_rate": 0.0986,
+        "squeeze_dir_precision": 0.7044
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6484,
+          "novel_acc": 0.631,
+          "hm": 0.6396,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.7,
+          "novel_acc": 0.5792,
+          "hm": 0.6339,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_scg": {
+          "base_acc": 0.7,
+          "novel_acc": 0.631,
+          "hm": 0.6637,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_naive": {
+          "base_acc": 0.1818,
+          "novel_acc": 0.631,
+          "hm": 0.2822,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.6484,
+          "novel_acc": 0.631,
+          "hm": 0.6396,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.6484,
+          "novel_acc": 0.631,
+          "hm": 0.6396,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.6536,
+          "novel_acc": 0.6419,
+          "hm": 0.6477,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      }
+    }
+  ],
+  "peak_vram_mb": 3096.4,
+  "seconds": 4534.4,
+  "protocol_note": "decouple_* 依赖 base-to-novel 标准协议下已知测试样本 base/novel 身份；非无监督自动分流。MMRL(CVPR2025) trainers/mmrl.py L419-424 同款做法。"
+}

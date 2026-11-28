@@ -1,8 +1,8 @@
 # RN50 骨干对照实验配置（M5 跨骨干鲁棒性验证）
 # 与 raa.yaml 唯一区别：backbone 换成 ResNet-50，其余超参与 ViT-B/16 完全一致，保证可比。
 
-backbone: "RN50"            # ResNet-50 (OpenAI CLIP 权重，QuickGELU)，验证尺度校准方向是否随骨干反转
-pretrained: "weights/openclip_RN50_openai.pt"   # 由 OpenAI 官方 RN50.pt 转换的 open_clip 权重（HF 源 502，改官方源）
+backbone: "RN50-quickgelu"  # ResNet-50 + QuickGELU（OpenAI CLIP RN50 原版激活），避免 quick_gelu 不匹配警告
+pretrained: "openai"        # open_clip 内置 RN50 OpenAI 权重（走 hf_hub timm/resnet50_clip.openai；本机需 HF_ENDPOINT=https://hf-mirror.com 绕过 502；权重已缓存）
 n_ctx: 16
 lr: 0.002
 epochs: 100

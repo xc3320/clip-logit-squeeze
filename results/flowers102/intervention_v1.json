@@ -1,0 +1,346 @@
+{
+  "dataset": "flowers102",
+  "tag": "v1",
+  "scales": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "0.0": {
+      "base_acc": 0.7242,
+      "novel_acc": 0.6354,
+      "hm": 0.6769,
+      "squeeze_rate": 0.1672
+    },
+    "0.25": {
+      "base_acc": 0.7283,
+      "novel_acc": 0.6332,
+      "hm": 0.6774,
+      "squeeze_rate": 0.1707
+    },
+    "0.5": {
+      "base_acc": 0.7317,
+      "novel_acc": 0.6314,
+      "hm": 0.6779,
+      "squeeze_rate": 0.1745
+    },
+    "1.0": {
+      "base_acc": 0.7388,
+      "novel_acc": 0.6273,
+      "hm": 0.6785,
+      "squeeze_rate": 0.1828
+    },
+    "2.0": {
+      "base_acc": 0.7535,
+      "novel_acc": 0.619,
+      "hm": 0.6797,
+      "squeeze_rate": 0.1996
+    },
+    "4.0": {
+      "base_acc": 0.7888,
+      "novel_acc": 0.5974,
+      "hm": 0.6799,
+      "squeeze_rate": 0.2396
+    },
+    "8.0": {
+      "base_acc": 0.8335,
+      "novel_acc": 0.5485,
+      "hm": 0.6616,
+      "squeeze_rate": 0.3275
+    }
+  },
+  "per_seed": [
+    {
+      "dataset": "flowers102",
+      "seed": 0,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7241,
+          "novel_acc": 0.6354,
+          "hm": 0.6769,
+          "squeeze_rate": 0.1672
+        },
+        "0.25": {
+          "base_acc": 0.7283,
+          "novel_acc": 0.6333,
+          "hm": 0.6775,
+          "squeeze_rate": 0.1705
+        },
+        "0.5": {
+          "base_acc": 0.7316,
+          "novel_acc": 0.6316,
+          "hm": 0.6779,
+          "squeeze_rate": 0.1742
+        },
+        "1.0": {
+          "base_acc": 0.738,
+          "novel_acc": 0.6276,
+          "hm": 0.6784,
+          "squeeze_rate": 0.1827
+        },
+        "2.0": {
+          "base_acc": 0.7548,
+          "novel_acc": 0.6194,
+          "hm": 0.6804,
+          "squeeze_rate": 0.1988
+        },
+        "4.0": {
+          "base_acc": 0.7905,
+          "novel_acc": 0.5977,
+          "hm": 0.6807,
+          "squeeze_rate": 0.2393
+        },
+        "8.0": {
+          "base_acc": 0.8321,
+          "novel_acc": 0.5482,
+          "hm": 0.661,
+          "squeeze_rate": 0.3279
+        }
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 1,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7225,
+          "novel_acc": 0.6354,
+          "hm": 0.6761,
+          "squeeze_rate": 0.1672
+        },
+        "0.25": {
+          "base_acc": 0.7274,
+          "novel_acc": 0.6333,
+          "hm": 0.6771,
+          "squeeze_rate": 0.1707
+        },
+        "0.5": {
+          "base_acc": 0.7299,
+          "novel_acc": 0.6316,
+          "hm": 0.6772,
+          "squeeze_rate": 0.174
+        },
+        "1.0": {
+          "base_acc": 0.7374,
+          "novel_acc": 0.6274,
+          "hm": 0.6779,
+          "squeeze_rate": 0.1827
+        },
+        "2.0": {
+          "base_acc": 0.7522,
+          "novel_acc": 0.6197,
+          "hm": 0.6795,
+          "squeeze_rate": 0.1993
+        },
+        "4.0": {
+          "base_acc": 0.7847,
+          "novel_acc": 0.5984,
+          "hm": 0.679,
+          "squeeze_rate": 0.2384
+        },
+        "8.0": {
+          "base_acc": 0.8305,
+          "novel_acc": 0.5506,
+          "hm": 0.6622,
+          "squeeze_rate": 0.3239
+        }
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 2,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7251,
+          "novel_acc": 0.6354,
+          "hm": 0.6773,
+          "squeeze_rate": 0.1672
+        },
+        "0.25": {
+          "base_acc": 0.7283,
+          "novel_acc": 0.633,
+          "hm": 0.6773,
+          "squeeze_rate": 0.171
+        },
+        "0.5": {
+          "base_acc": 0.7328,
+          "novel_acc": 0.6314,
+          "hm": 0.6783,
+          "squeeze_rate": 0.1747
+        },
+        "1.0": {
+          "base_acc": 0.7393,
+          "novel_acc": 0.6276,
+          "hm": 0.6789,
+          "squeeze_rate": 0.1827
+        },
+        "2.0": {
+          "base_acc": 0.7538,
+          "novel_acc": 0.619,
+          "hm": 0.6798,
+          "squeeze_rate": 0.2002
+        },
+        "4.0": {
+          "base_acc": 0.7899,
+          "novel_acc": 0.597,
+          "hm": 0.68,
+          "squeeze_rate": 0.2415
+        },
+        "8.0": {
+          "base_acc": 0.836,
+          "novel_acc": 0.5492,
+          "hm": 0.6629,
+          "squeeze_rate": 0.3288
+        }
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 3,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7219,
+          "novel_acc": 0.6354,
+          "hm": 0.6759,
+          "squeeze_rate": 0.1672
+        },
+        "0.25": {
+          "base_acc": 0.7261,
+          "novel_acc": 0.633,
+          "hm": 0.6764,
+          "squeeze_rate": 0.1707
+        },
+        "0.5": {
+          "base_acc": 0.7296,
+          "novel_acc": 0.6314,
+          "hm": 0.677,
+          "squeeze_rate": 0.1745
+        },
+        "1.0": {
+          "base_acc": 0.7367,
+          "novel_acc": 0.6269,
+          "hm": 0.6774,
+          "squeeze_rate": 0.1829
+        },
+        "2.0": {
+          "base_acc": 0.7512,
+          "novel_acc": 0.6178,
+          "hm": 0.678,
+          "squeeze_rate": 0.2005
+        },
+        "4.0": {
+          "base_acc": 0.786,
+          "novel_acc": 0.5974,
+          "hm": 0.6789,
+          "squeeze_rate": 0.2389
+        },
+        "8.0": {
+          "base_acc": 0.8327,
+          "novel_acc": 0.5464,
+          "hm": 0.6598,
+          "squeeze_rate": 0.3288
+        }
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 4,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7274,
+          "novel_acc": 0.6354,
+          "hm": 0.6783,
+          "squeeze_rate": 0.1672
+        },
+        "0.25": {
+          "base_acc": 0.7312,
+          "novel_acc": 0.6333,
+          "hm": 0.6787,
+          "squeeze_rate": 0.1707
+        },
+        "0.5": {
+          "base_acc": 0.7345,
+          "novel_acc": 0.6311,
+          "hm": 0.6789,
+          "squeeze_rate": 0.1749
+        },
+        "1.0": {
+          "base_acc": 0.7428,
+          "novel_acc": 0.6272,
+          "hm": 0.6801,
+          "squeeze_rate": 0.1831
+        },
+        "2.0": {
+          "base_acc": 0.7557,
+          "novel_acc": 0.6192,
+          "hm": 0.6807,
+          "squeeze_rate": 0.1993
+        },
+        "4.0": {
+          "base_acc": 0.7928,
+          "novel_acc": 0.5965,
+          "hm": 0.6808,
+          "squeeze_rate": 0.24
+        },
+        "8.0": {
+          "base_acc": 0.8363,
+          "novel_acc": 0.548,
+          "hm": 0.6621,
+          "squeeze_rate": 0.3283
+        }
+      }
+    }
+  ],
+  "seconds": 303.0
+}

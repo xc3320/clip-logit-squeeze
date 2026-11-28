@@ -1,0 +1,479 @@
+{
+  "dataset": "eurosat",
+  "tag": "p0_eurosat5full",
+  "methods": [
+    "clip0",
+    "vis_probe",
+    "naive",
+    "cal_only",
+    "gate_naive",
+    "gate_calibrated",
+    "gate_cal_bal"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.4426,
+        "std": 0.0003
+      },
+      "novel_acc": {
+        "mean": 0.3455,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.3881,
+        "std": 0.0001
+      }
+    },
+    "vis_probe": {
+      "base_acc": {
+        "mean": 0.8844,
+        "std": 0.014
+      },
+      "novel_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "naive": {
+      "base_acc": {
+        "mean": 0.6712,
+        "std": 0.0113
+      },
+      "novel_acc": {
+        "mean": 0.3115,
+        "std": 0.0021
+      },
+      "hm": {
+        "mean": 0.4255,
+        "std": 0.0014
+      }
+    },
+    "cal_only": {
+      "base_acc": {
+        "mean": 0.7936,
+        "std": 0.0105
+      },
+      "novel_acc": {
+        "mean": 0.127,
+        "std": 0.0118
+      },
+      "hm": {
+        "mean": 0.2188,
+        "std": 0.0179
+      }
+    },
+    "gate_naive": {
+      "base_acc": {
+        "mean": 0.0119,
+        "std": 0.0156
+      },
+      "novel_acc": {
+        "mean": 0.5578,
+        "std": 0.0002
+      },
+      "hm": {
+        "mean": 0.0225,
+        "std": 0.0292
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.6393,
+        "std": 0.0174
+      },
+      "novel_acc": {
+        "mean": 0.3553,
+        "std": 0.0072
+      },
+      "hm": {
+        "mean": 0.4567,
+        "std": 0.0094
+      }
+    },
+    "gate_cal_bal": {
+      "base_acc": {
+        "mean": 0.5641,
+        "std": 0.0239
+      },
+      "novel_acc": {
+        "mean": 0.3534,
+        "std": 0.0048
+      },
+      "hm": {
+        "mean": 0.4345,
+        "std": 0.0094
+      }
+    }
+  },
+  "mechanism": {
+    "text_std": 1.6545,
+    "text_mean": 23.7999,
+    "vis_std": 0.5311,
+    "vis_mean": 0.0,
+    "vis_to_text_std_ratio": 0.321,
+    "gate_base_text_weight_mean": 0.6492,
+    "gate_base_text_weight_min": 0.3092,
+    "rel_min": 0.0375,
+    "rel_max": 0.9375
+  },
+  "per_seed": [
+    {
+      "dataset": "eurosat",
+      "seed": 0,
+      "n_base": 5,
+      "n_novel": 5,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4425,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "vis_probe": {
+          "base_acc": 0.8696,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "naive": {
+          "base_acc": 0.67,
+          "novel_acc": 0.3131,
+          "hm": 0.4267,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "cal_only": {
+          "base_acc": 0.7899,
+          "novel_acc": 0.1348,
+          "hm": 0.2304,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_naive": {
+          "base_acc": 0.0184,
+          "novel_acc": 0.5578,
+          "hm": 0.0356,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6452,
+          "novel_acc": 0.3462,
+          "hm": 0.4506,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.5603,
+          "novel_acc": 0.3503,
+          "hm": 0.4311,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      },
+      "mechanism": {
+        "text_std": 1.6543,
+        "text_mean": 23.7998,
+        "vis_std": 0.5312,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.3211,
+        "gate_base_text_weight_mean": 0.649,
+        "gate_base_text_weight_min": 0.3184,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0625,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 1,
+      "n_base": 5,
+      "n_novel": 5,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4429,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "vis_probe": {
+          "base_acc": 0.9078,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "naive": {
+          "base_acc": 0.6537,
+          "novel_acc": 0.3136,
+          "hm": 0.4239,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "cal_only": {
+          "base_acc": 0.7782,
+          "novel_acc": 0.1087,
+          "hm": 0.1907,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_naive": {
+          "base_acc": 0.0006,
+          "novel_acc": 0.5579,
+          "hm": 0.0013,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6453,
+          "novel_acc": 0.3575,
+          "hm": 0.4601,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.5753,
+          "novel_acc": 0.3618,
+          "hm": 0.4443,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      },
+      "mechanism": {
+        "text_std": 1.6547,
+        "text_mean": 23.8001,
+        "vis_std": 0.4945,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.2988,
+        "gate_base_text_weight_mean": 0.6086,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 0.875
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 2,
+      "n_base": 5,
+      "n_novel": 5,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4427,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "vis_probe": {
+          "base_acc": 0.8736,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "naive": {
+          "base_acc": 0.6894,
+          "novel_acc": 0.3087,
+          "hm": 0.4264,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "cal_only": {
+          "base_acc": 0.8099,
+          "novel_acc": 0.1402,
+          "hm": 0.2391,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_naive": {
+          "base_acc": 0.0006,
+          "novel_acc": 0.5579,
+          "hm": 0.0013,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6409,
+          "novel_acc": 0.3558,
+          "hm": 0.4575,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.5647,
+          "novel_acc": 0.3485,
+          "hm": 0.431,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      },
+      "mechanism": {
+        "text_std": 1.6546,
+        "text_mean": 23.7998,
+        "vis_std": 0.5643,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.3411,
+        "gate_base_text_weight_mean": 0.6596,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 0.9375
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 3,
+      "n_base": 5,
+      "n_novel": 5,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4421,
+          "novel_acc": 0.3455,
+          "hm": 0.3879,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "vis_probe": {
+          "base_acc": 0.8784,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "naive": {
+          "base_acc": 0.6731,
+          "novel_acc": 0.3093,
+          "hm": 0.4238,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "cal_only": {
+          "base_acc": 0.7909,
+          "novel_acc": 0.1333,
+          "hm": 0.2282,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_naive": {
+          "base_acc": 0.0399,
+          "novel_acc": 0.5575,
+          "hm": 0.0744,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6065,
+          "novel_acc": 0.3498,
+          "hm": 0.4437,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.5236,
+          "novel_acc": 0.3512,
+          "hm": 0.4204,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      },
+      "mechanism": {
+        "text_std": 1.6545,
+        "text_mean": 23.7999,
+        "vis_std": 0.5448,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.3293,
+        "gate_base_text_weight_mean": 0.7062,
+        "gate_base_text_weight_min": 0.3184,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0625,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 4,
+      "n_base": 5,
+      "n_novel": 5,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.443,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "vis_probe": {
+          "base_acc": 0.8924,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "naive": {
+          "base_acc": 0.67,
+          "novel_acc": 0.313,
+          "hm": 0.4267,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "cal_only": {
+          "base_acc": 0.7991,
+          "novel_acc": 0.118,
+          "hm": 0.2056,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_naive": {
+          "base_acc": 0.0,
+          "novel_acc": 0.5579,
+          "hm": 0.0,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6586,
+          "novel_acc": 0.3672,
+          "hm": 0.4715,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.5968,
+          "novel_acc": 0.3554,
+          "hm": 0.4455,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      },
+      "mechanism": {
+        "text_std": 1.6544,
+        "text_mean": 23.7999,
+        "vis_std": 0.5205,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.3146,
+        "gate_base_text_weight_mean": 0.6224,
+        "gate_base_text_weight_min": 0.3184,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0625,
+        "rel_max": 0.875
+      }
+    }
+  ],
+  "peak_vram_mb": 1271.6,
+  "seconds": 924.4
+}

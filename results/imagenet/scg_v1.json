@@ -1,0 +1,479 @@
+{
+  "dataset": "imagenet",
+  "tag": "v1",
+  "methods": [
+    "clip0",
+    "vis_probe",
+    "naive",
+    "cal_only",
+    "gate_naive",
+    "gate_calibrated",
+    "gate_cal_bal"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.6466,
+        "std": 0.0015
+      },
+      "novel_acc": {
+        "mean": 0.631,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6387,
+        "std": 0.0008
+      }
+    },
+    "vis_probe": {
+      "base_acc": {
+        "mean": 0.632,
+        "std": 0.0032
+      },
+      "novel_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "naive": {
+      "base_acc": {
+        "mean": 0.6521,
+        "std": 0.0016
+      },
+      "novel_acc": {
+        "mean": 0.6287,
+        "std": 0.0001
+      },
+      "hm": {
+        "mean": 0.6402,
+        "std": 0.0008
+      }
+    },
+    "cal_only": {
+      "base_acc": {
+        "mean": 0.7533,
+        "std": 0.0019
+      },
+      "novel_acc": {
+        "mean": 0.0068,
+        "std": 0.0003
+      },
+      "hm": {
+        "mean": 0.0136,
+        "std": 0.0006
+      }
+    },
+    "gate_naive": {
+      "base_acc": {
+        "mean": 0.1862,
+        "std": 0.0024
+      },
+      "novel_acc": {
+        "mean": 0.7086,
+        "std": 0.0001
+      },
+      "hm": {
+        "mean": 0.2948,
+        "std": 0.0031
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.6981,
+        "std": 0.0036
+      },
+      "novel_acc": {
+        "mean": 0.5802,
+        "std": 0.0009
+      },
+      "hm": {
+        "mean": 0.6337,
+        "std": 0.0015
+      }
+    },
+    "gate_cal_bal": {
+      "base_acc": {
+        "mean": 0.6982,
+        "std": 0.0036
+      },
+      "novel_acc": {
+        "mean": 0.5808,
+        "std": 0.001
+      },
+      "hm": {
+        "mean": 0.6341,
+        "std": 0.0014
+      }
+    }
+  },
+  "mechanism": {
+    "text_std": 2.9758,
+    "text_mean": 17.8228,
+    "vis_std": 0.0117,
+    "vis_mean": 0.0,
+    "vis_to_text_std_ratio": 0.0039,
+    "gate_base_text_weight_mean": 0.7462,
+    "gate_base_text_weight_min": 0.2954,
+    "rel_min": 0.0,
+    "rel_max": 1.0
+  },
+  "per_seed": [
+    {
+      "dataset": "imagenet",
+      "seed": 0,
+      "n_base": 500,
+      "n_novel": 500,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "vis_probe": {
+          "base_acc": 0.635,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "naive": {
+          "base_acc": 0.6501,
+          "novel_acc": 0.6287,
+          "hm": 0.6392,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "cal_only": {
+          "base_acc": 0.7525,
+          "novel_acc": 0.0066,
+          "hm": 0.0131,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_naive": {
+          "base_acc": 0.1868,
+          "novel_acc": 0.7087,
+          "hm": 0.2956,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6979,
+          "novel_acc": 0.5793,
+          "hm": 0.6331,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.6983,
+          "novel_acc": 0.5803,
+          "hm": 0.6338,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      },
+      "mechanism": {
+        "text_std": 2.9759,
+        "text_mean": 17.8238,
+        "vis_std": 0.0117,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0039,
+        "gate_base_text_weight_mean": 0.7471,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 1,
+      "n_base": 500,
+      "n_novel": 500,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6479,
+          "novel_acc": 0.631,
+          "hm": 0.6394,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "vis_probe": {
+          "base_acc": 0.6295,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "naive": {
+          "base_acc": 0.6536,
+          "novel_acc": 0.6287,
+          "hm": 0.6409,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "cal_only": {
+          "base_acc": 0.7545,
+          "novel_acc": 0.0066,
+          "hm": 0.0131,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_naive": {
+          "base_acc": 0.1856,
+          "novel_acc": 0.7087,
+          "hm": 0.2942,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6928,
+          "novel_acc": 0.5814,
+          "hm": 0.6322,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.6926,
+          "novel_acc": 0.5822,
+          "hm": 0.6327,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      },
+      "mechanism": {
+        "text_std": 2.9754,
+        "text_mean": 17.8245,
+        "vis_std": 0.0117,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0039,
+        "gate_base_text_weight_mean": 0.7439,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 2,
+      "n_base": 500,
+      "n_novel": 500,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6472,
+          "novel_acc": 0.631,
+          "hm": 0.639,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "vis_probe": {
+          "base_acc": 0.6292,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "naive": {
+          "base_acc": 0.6525,
+          "novel_acc": 0.6286,
+          "hm": 0.6403,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "cal_only": {
+          "base_acc": 0.7531,
+          "novel_acc": 0.0072,
+          "hm": 0.0143,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_naive": {
+          "base_acc": 0.189,
+          "novel_acc": 0.7088,
+          "hm": 0.2984,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.7036,
+          "novel_acc": 0.5809,
+          "hm": 0.6364,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.7036,
+          "novel_acc": 0.5815,
+          "hm": 0.6368,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      },
+      "mechanism": {
+        "text_std": 2.9757,
+        "text_mean": 17.8223,
+        "vis_std": 0.0117,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0039,
+        "gate_base_text_weight_mean": 0.7476,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 3,
+      "n_base": 500,
+      "n_novel": 500,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6448,
+          "novel_acc": 0.631,
+          "hm": 0.6378,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "vis_probe": {
+          "base_acc": 0.6296,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "naive": {
+          "base_acc": 0.6502,
+          "novel_acc": 0.6288,
+          "hm": 0.6393,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "cal_only": {
+          "base_acc": 0.7503,
+          "novel_acc": 0.0066,
+          "hm": 0.0132,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_naive": {
+          "base_acc": 0.1876,
+          "novel_acc": 0.7086,
+          "hm": 0.2967,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6962,
+          "novel_acc": 0.58,
+          "hm": 0.6328,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.6968,
+          "novel_acc": 0.5808,
+          "hm": 0.6335,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      },
+      "mechanism": {
+        "text_std": 2.976,
+        "text_mean": 17.8215,
+        "vis_std": 0.0117,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0039,
+        "gate_base_text_weight_mean": 0.749,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "imagenet",
+      "seed": 4,
+      "n_base": 500,
+      "n_novel": 500,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.6484,
+          "novel_acc": 0.631,
+          "hm": 0.6396,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "vis_probe": {
+          "base_acc": 0.6368,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "naive": {
+          "base_acc": 0.6539,
+          "novel_acc": 0.6287,
+          "hm": 0.6411,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "cal_only": {
+          "base_acc": 0.7561,
+          "novel_acc": 0.0072,
+          "hm": 0.0143,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_naive": {
+          "base_acc": 0.1818,
+          "novel_acc": 0.7084,
+          "hm": 0.2893,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.7,
+          "novel_acc": 0.5792,
+          "hm": 0.6339,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.6999,
+          "novel_acc": 0.5793,
+          "hm": 0.6339,
+          "n_base_test": 17000,
+          "n_novel_test": 25000
+        }
+      },
+      "mechanism": {
+        "text_std": 2.9761,
+        "text_mean": 17.8217,
+        "vis_std": 0.0117,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0039,
+        "gate_base_text_weight_mean": 0.7432,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    }
+  ],
+  "peak_vram_mb": 3096.4,
+  "seconds": 1830.6
+}

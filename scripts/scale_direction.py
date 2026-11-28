@@ -34,7 +34,7 @@ def main():
 
     cfgs = [
         ("ViT-B/16", "ViT-B-16-quickgelu", "openai"),
-        ("RN50", "RN50", "weights/openclip_RN50_openai.pt"),
+        ("RN50", "RN50-quickgelu", "openai"),  # 权重走 hf-mirror 缓存；本机需 HF_ENDPOINT=https://hf-mirror.com
     ]
 
     split_fp = os.path.join(ROOT, "data", "splits", f"{args.dataset}_seed{args.seed}.csv")

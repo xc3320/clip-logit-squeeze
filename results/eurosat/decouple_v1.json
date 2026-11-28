@@ -1,0 +1,483 @@
+{
+  "dataset": "eurosat",
+  "tag": "v1",
+  "methods": [
+    "clip0",
+    "gate_calibrated",
+    "decouple_scg",
+    "decouple_naive",
+    "decouple_fulltext",
+    "decouple_auto_disagree",
+    "decouple_auto_b2n"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.4426,
+        "std": 0.0003
+      },
+      "novel_acc": {
+        "mean": 0.3455,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.3881,
+        "std": 0.0001
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.6393,
+        "std": 0.0174
+      },
+      "novel_acc": {
+        "mean": 0.3553,
+        "std": 0.0072
+      },
+      "hm": {
+        "mean": 0.4567,
+        "std": 0.0094
+      }
+    },
+    "decouple_scg": {
+      "base_acc": {
+        "mean": 0.6393,
+        "std": 0.0174
+      },
+      "novel_acc": {
+        "mean": 0.3455,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.4485,
+        "std": 0.0044
+      }
+    },
+    "decouple_naive": {
+      "base_acc": {
+        "mean": 0.0119,
+        "std": 0.0156
+      },
+      "novel_acc": {
+        "mean": 0.3455,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0218,
+        "std": 0.0281
+      }
+    },
+    "decouple_fulltext": {
+      "base_acc": {
+        "mean": 0.4426,
+        "std": 0.0003
+      },
+      "novel_acc": {
+        "mean": 0.3455,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.3881,
+        "std": 0.0001
+      }
+    },
+    "decouple_auto_disagree": {
+      "base_acc": {
+        "mean": 0.4426,
+        "std": 0.0003
+      },
+      "novel_acc": {
+        "mean": 0.3455,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.3881,
+        "std": 0.0001
+      }
+    },
+    "decouple_auto_b2n": {
+      "base_acc": {
+        "mean": 0.5239,
+        "std": 0.0089
+      },
+      "novel_acc": {
+        "mean": 0.3692,
+        "std": 0.0084
+      },
+      "hm": {
+        "mean": 0.4331,
+        "std": 0.0084
+      }
+    }
+  },
+  "test_sampling": "全量测试集",
+  "n_test_samples_per_seed": [
+    26920,
+    26920,
+    26920,
+    26920,
+    26920
+  ],
+  "novel_squeezed_ratio": {
+    "mean": 0.4751,
+    "per_seed": [
+      0.5021,
+      0.4563,
+      0.4878,
+      0.4978,
+      0.4317
+    ]
+  },
+  "auto_diag": {
+    "disagree_rate": 0.2255,
+    "squeeze_dir_rate": 0.0768,
+    "disagree_on_novel_rate": 0.0853,
+    "squeeze_dir_precision": 0.1734
+  },
+  "per_seed": [
+    {
+      "dataset": "eurosat",
+      "seed": 0,
+      "n_base": 5,
+      "n_novel": 5,
+      "n_test_samples": 26920,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.5021,
+      "novel_pred_as_base": 6527,
+      "novel_total": 13000,
+      "auto_diag": {
+        "disagree_rate": 0.2153,
+        "squeeze_dir_rate": 0.0844,
+        "disagree_on_novel_rate": 0.0718,
+        "squeeze_dir_precision": 0.1632
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4425,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6452,
+          "novel_acc": 0.3462,
+          "hm": 0.4506,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6452,
+          "novel_acc": 0.3455,
+          "hm": 0.45,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_naive": {
+          "base_acc": 0.0184,
+          "novel_acc": 0.3455,
+          "hm": 0.0349,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.4425,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.4425,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.5179,
+          "novel_acc": 0.359,
+          "hm": 0.424,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 1,
+      "n_base": 5,
+      "n_novel": 5,
+      "n_test_samples": 26920,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.4563,
+      "novel_pred_as_base": 5932,
+      "novel_total": 13000,
+      "auto_diag": {
+        "disagree_rate": 0.2274,
+        "squeeze_dir_rate": 0.078,
+        "disagree_on_novel_rate": 0.0852,
+        "squeeze_dir_precision": 0.1624
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4429,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6453,
+          "novel_acc": 0.3575,
+          "hm": 0.4601,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6453,
+          "novel_acc": 0.3455,
+          "hm": 0.4501,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_naive": {
+          "base_acc": 0.0006,
+          "novel_acc": 0.3455,
+          "hm": 0.0013,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.4429,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.4429,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.5252,
+          "novel_acc": 0.3732,
+          "hm": 0.4364,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 2,
+      "n_base": 5,
+      "n_novel": 5,
+      "n_test_samples": 26920,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.4878,
+      "novel_pred_as_base": 6341,
+      "novel_total": 13000,
+      "auto_diag": {
+        "disagree_rate": 0.2506,
+        "squeeze_dir_rate": 0.0753,
+        "disagree_on_novel_rate": 0.1094,
+        "squeeze_dir_precision": 0.2372
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4427,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6409,
+          "novel_acc": 0.3558,
+          "hm": 0.4575,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6409,
+          "novel_acc": 0.3455,
+          "hm": 0.449,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_naive": {
+          "base_acc": 0.0006,
+          "novel_acc": 0.3455,
+          "hm": 0.0013,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.4427,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.4427,
+          "novel_acc": 0.3455,
+          "hm": 0.3881,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.5362,
+          "novel_acc": 0.3732,
+          "hm": 0.4401,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 3,
+      "n_base": 5,
+      "n_novel": 5,
+      "n_test_samples": 26920,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.4978,
+      "novel_pred_as_base": 6471,
+      "novel_total": 13000,
+      "auto_diag": {
+        "disagree_rate": 0.1789,
+        "squeeze_dir_rate": 0.063,
+        "disagree_on_novel_rate": 0.0598,
+        "squeeze_dir_precision": 0.1557
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.4421,
+          "novel_acc": 0.3455,
+          "hm": 0.3879,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6065,
+          "novel_acc": 0.3498,
+          "hm": 0.4437,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6065,
+          "novel_acc": 0.3455,
+          "hm": 0.4402,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_naive": {
+          "base_acc": 0.0399,
+          "novel_acc": 0.3455,
+          "hm": 0.0715,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.4421,
+          "novel_acc": 0.3455,
+          "hm": 0.3879,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.4421,
+          "novel_acc": 0.3455,
+          "hm": 0.3879,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.5106,
+          "novel_acc": 0.3601,
+          "hm": 0.4223,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      }
+    },
+    {
+      "dataset": "eurosat",
+      "seed": 4,
+      "n_base": 5,
+      "n_novel": 5,
+      "n_test_samples": 26920,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.4317,
+      "novel_pred_as_base": 5612,
+      "novel_total": 13000,
+      "auto_diag": {
+        "disagree_rate": 0.2555,
+        "squeeze_dir_rate": 0.0832,
+        "disagree_on_novel_rate": 0.1004,
+        "squeeze_dir_precision": 0.1486
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.443,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "gate_calibrated": {
+          "base_acc": 0.6586,
+          "novel_acc": 0.3672,
+          "hm": 0.4715,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_scg": {
+          "base_acc": 0.6586,
+          "novel_acc": 0.3455,
+          "hm": 0.4533,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_naive": {
+          "base_acc": 0.0,
+          "novel_acc": 0.3455,
+          "hm": 0.0,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.443,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.443,
+          "novel_acc": 0.3455,
+          "hm": 0.3882,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.5294,
+          "novel_acc": 0.3806,
+          "hm": 0.4428,
+          "n_base_test": 13920,
+          "n_novel_test": 13000
+        }
+      }
+    }
+  ],
+  "peak_vram_mb": 1271.6,
+  "seconds": 1580.7,
+  "protocol_note": "decouple_* 依赖 base-to-novel 标准协议下已知测试样本 base/novel 身份；非无监督自动分流。MMRL(CVPR2025) trainers/mmrl.py L419-424 同款做法。"
+}

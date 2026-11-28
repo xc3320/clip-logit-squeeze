@@ -1,0 +1,346 @@
+{
+  "dataset": "oxfordpets",
+  "tag": "v1",
+  "scales": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "0.0": {
+      "base_acc": 0.7944,
+      "novel_acc": 0.8955,
+      "hm": 0.8419,
+      "squeeze_rate": 0.0681
+    },
+    "0.25": {
+      "base_acc": 0.7991,
+      "novel_acc": 0.8881,
+      "hm": 0.8412,
+      "squeeze_rate": 0.0762
+    },
+    "0.5": {
+      "base_acc": 0.8055,
+      "novel_acc": 0.8805,
+      "hm": 0.8413,
+      "squeeze_rate": 0.0859
+    },
+    "1.0": {
+      "base_acc": 0.8196,
+      "novel_acc": 0.8599,
+      "hm": 0.8393,
+      "squeeze_rate": 0.1074
+    },
+    "2.0": {
+      "base_acc": 0.8365,
+      "novel_acc": 0.8152,
+      "hm": 0.8257,
+      "squeeze_rate": 0.1574
+    },
+    "4.0": {
+      "base_acc": 0.8536,
+      "novel_acc": 0.7076,
+      "hm": 0.7738,
+      "squeeze_rate": 0.2697
+    },
+    "8.0": {
+      "base_acc": 0.8588,
+      "novel_acc": 0.4825,
+      "hm": 0.6178,
+      "squeeze_rate": 0.5016
+    }
+  },
+  "per_seed": [
+    {
+      "dataset": "oxfordpets",
+      "seed": 0,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7969,
+          "novel_acc": 0.8955,
+          "hm": 0.8433,
+          "squeeze_rate": 0.0681
+        },
+        "0.25": {
+          "base_acc": 0.8023,
+          "novel_acc": 0.8881,
+          "hm": 0.843,
+          "squeeze_rate": 0.076
+        },
+        "0.5": {
+          "base_acc": 0.8083,
+          "novel_acc": 0.8802,
+          "hm": 0.8427,
+          "squeeze_rate": 0.086
+        },
+        "1.0": {
+          "base_acc": 0.8203,
+          "novel_acc": 0.8617,
+          "hm": 0.8405,
+          "squeeze_rate": 0.105
+        },
+        "2.0": {
+          "base_acc": 0.8363,
+          "novel_acc": 0.8174,
+          "hm": 0.8268,
+          "squeeze_rate": 0.1551
+        },
+        "4.0": {
+          "base_acc": 0.849,
+          "novel_acc": 0.7108,
+          "hm": 0.7738,
+          "squeeze_rate": 0.267
+        },
+        "8.0": {
+          "base_acc": 0.8577,
+          "novel_acc": 0.4839,
+          "hm": 0.6187,
+          "squeeze_rate": 0.5003
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 1,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7943,
+          "novel_acc": 0.8955,
+          "hm": 0.8419,
+          "squeeze_rate": 0.0681
+        },
+        "0.25": {
+          "base_acc": 0.8009,
+          "novel_acc": 0.8881,
+          "hm": 0.8423,
+          "squeeze_rate": 0.076
+        },
+        "0.5": {
+          "base_acc": 0.8056,
+          "novel_acc": 0.8807,
+          "hm": 0.8415,
+          "squeeze_rate": 0.0855
+        },
+        "1.0": {
+          "base_acc": 0.8216,
+          "novel_acc": 0.8602,
+          "hm": 0.8405,
+          "squeeze_rate": 0.1071
+        },
+        "2.0": {
+          "base_acc": 0.8363,
+          "novel_acc": 0.819,
+          "hm": 0.8276,
+          "squeeze_rate": 0.1536
+        },
+        "4.0": {
+          "base_acc": 0.853,
+          "novel_acc": 0.7108,
+          "hm": 0.7755,
+          "squeeze_rate": 0.266
+        },
+        "8.0": {
+          "base_acc": 0.855,
+          "novel_acc": 0.4966,
+          "hm": 0.6283,
+          "squeeze_rate": 0.4871
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 2,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "squeeze_rate": 0.0681
+        },
+        "0.25": {
+          "base_acc": 0.7983,
+          "novel_acc": 0.8881,
+          "hm": 0.8408,
+          "squeeze_rate": 0.0765
+        },
+        "0.5": {
+          "base_acc": 0.8036,
+          "novel_acc": 0.8807,
+          "hm": 0.8404,
+          "squeeze_rate": 0.086
+        },
+        "1.0": {
+          "base_acc": 0.8163,
+          "novel_acc": 0.8612,
+          "hm": 0.8382,
+          "squeeze_rate": 0.1066
+        },
+        "2.0": {
+          "base_acc": 0.8317,
+          "novel_acc": 0.8164,
+          "hm": 0.8239,
+          "squeeze_rate": 0.1562
+        },
+        "4.0": {
+          "base_acc": 0.8477,
+          "novel_acc": 0.7092,
+          "hm": 0.7723,
+          "squeeze_rate": 0.2681
+        },
+        "8.0": {
+          "base_acc": 0.8537,
+          "novel_acc": 0.4781,
+          "hm": 0.6129,
+          "squeeze_rate": 0.5061
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 3,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7896,
+          "novel_acc": 0.8955,
+          "hm": 0.8392,
+          "squeeze_rate": 0.0681
+        },
+        "0.25": {
+          "base_acc": 0.7936,
+          "novel_acc": 0.8881,
+          "hm": 0.8382,
+          "squeeze_rate": 0.0765
+        },
+        "0.5": {
+          "base_acc": 0.8016,
+          "novel_acc": 0.8802,
+          "hm": 0.8391,
+          "squeeze_rate": 0.0865
+        },
+        "1.0": {
+          "base_acc": 0.8183,
+          "novel_acc": 0.8586,
+          "hm": 0.838,
+          "squeeze_rate": 0.1092
+        },
+        "2.0": {
+          "base_acc": 0.8383,
+          "novel_acc": 0.8106,
+          "hm": 0.8242,
+          "squeeze_rate": 0.162
+        },
+        "4.0": {
+          "base_acc": 0.8577,
+          "novel_acc": 0.7013,
+          "hm": 0.7717,
+          "squeeze_rate": 0.276
+        },
+        "8.0": {
+          "base_acc": 0.8664,
+          "novel_acc": 0.4781,
+          "hm": 0.6162,
+          "squeeze_rate": 0.5066
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 4,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "squeeze_rate": 0.0681
+        },
+        "0.25": {
+          "base_acc": 0.8003,
+          "novel_acc": 0.8881,
+          "hm": 0.8419,
+          "squeeze_rate": 0.076
+        },
+        "0.5": {
+          "base_acc": 0.8083,
+          "novel_acc": 0.8807,
+          "hm": 0.843,
+          "squeeze_rate": 0.0855
+        },
+        "1.0": {
+          "base_acc": 0.8216,
+          "novel_acc": 0.858,
+          "hm": 0.8395,
+          "squeeze_rate": 0.1092
+        },
+        "2.0": {
+          "base_acc": 0.8397,
+          "novel_acc": 0.8127,
+          "hm": 0.826,
+          "squeeze_rate": 0.1599
+        },
+        "4.0": {
+          "base_acc": 0.8604,
+          "novel_acc": 0.7061,
+          "hm": 0.7756,
+          "squeeze_rate": 0.2712
+        },
+        "8.0": {
+          "base_acc": 0.8611,
+          "novel_acc": 0.476,
+          "hm": 0.6131,
+          "squeeze_rate": 0.5077
+        }
+      }
+    }
+  ],
+  "seconds": 126.8
+}

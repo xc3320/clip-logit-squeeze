@@ -1,0 +1,483 @@
+{
+  "dataset": "oxfordpets",
+  "tag": "v1",
+  "methods": [
+    "clip0",
+    "gate_calibrated",
+    "decouple_scg",
+    "decouple_naive",
+    "decouple_fulltext",
+    "decouple_auto_disagree",
+    "decouple_auto_b2n"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.7944,
+        "std": 0.0025
+      },
+      "novel_acc": {
+        "mean": 0.8955,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8419,
+        "std": 0.0014
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.8748,
+        "std": 0.0055
+      },
+      "novel_acc": {
+        "mean": 0.8812,
+        "std": 0.0015
+      },
+      "hm": {
+        "mean": 0.878,
+        "std": 0.0025
+      }
+    },
+    "decouple_scg": {
+      "base_acc": {
+        "mean": 0.8748,
+        "std": 0.0055
+      },
+      "novel_acc": {
+        "mean": 0.8955,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.885,
+        "std": 0.0028
+      }
+    },
+    "decouple_naive": {
+      "base_acc": {
+        "mean": 0.4528,
+        "std": 0.0171
+      },
+      "novel_acc": {
+        "mean": 0.8955,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6013,
+        "std": 0.0149
+      }
+    },
+    "decouple_fulltext": {
+      "base_acc": {
+        "mean": 0.7944,
+        "std": 0.0025
+      },
+      "novel_acc": {
+        "mean": 0.8955,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8419,
+        "std": 0.0014
+      }
+    },
+    "decouple_auto_disagree": {
+      "base_acc": {
+        "mean": 0.7944,
+        "std": 0.0025
+      },
+      "novel_acc": {
+        "mean": 0.8955,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8419,
+        "std": 0.0014
+      }
+    },
+    "decouple_auto_b2n": {
+      "base_acc": {
+        "mean": 0.8291,
+        "std": 0.0047
+      },
+      "novel_acc": {
+        "mean": 0.8968,
+        "std": 0.0005
+      },
+      "hm": {
+        "mean": 0.8616,
+        "std": 0.0024
+      }
+    }
+  },
+  "test_sampling": "全量测试集",
+  "n_test_samples_per_seed": [
+    3392,
+    3392,
+    3392,
+    3392,
+    3392
+  ],
+  "novel_squeezed_ratio": {
+    "mean": 0.0844,
+    "per_seed": [
+      0.0844,
+      0.0839,
+      0.0834,
+      0.0871,
+      0.0834
+    ]
+  },
+  "auto_diag": {
+    "disagree_rate": 0.0562,
+    "squeeze_dir_rate": 0.0304,
+    "disagree_on_novel_rate": 0.0117,
+    "squeeze_dir_precision": 0.3339
+  },
+  "per_seed": [
+    {
+      "dataset": "oxfordpets",
+      "seed": 0,
+      "n_base": 18,
+      "n_novel": 19,
+      "n_test_samples": 3392,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0844,
+      "novel_pred_as_base": 160,
+      "novel_total": 1895,
+      "auto_diag": {
+        "disagree_rate": 0.0587,
+        "squeeze_dir_rate": 0.0315,
+        "disagree_on_novel_rate": 0.0115,
+        "squeeze_dir_precision": 0.3178
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7969,
+          "novel_acc": 0.8955,
+          "hm": 0.8433,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8811,
+          "novel_acc": 0.8807,
+          "hm": 0.8809,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_scg": {
+          "base_acc": 0.8811,
+          "novel_acc": 0.8955,
+          "hm": 0.8882,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_naive": {
+          "base_acc": 0.483,
+          "novel_acc": 0.8955,
+          "hm": 0.6275,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.7969,
+          "novel_acc": 0.8955,
+          "hm": 0.8433,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.7969,
+          "novel_acc": 0.8955,
+          "hm": 0.8433,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.833,
+          "novel_acc": 0.8966,
+          "hm": 0.8636,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 1,
+      "n_base": 18,
+      "n_novel": 19,
+      "n_test_samples": 3392,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0839,
+      "novel_pred_as_base": 159,
+      "novel_total": 1895,
+      "auto_diag": {
+        "disagree_rate": 0.0542,
+        "squeeze_dir_rate": 0.0298,
+        "disagree_on_novel_rate": 0.0115,
+        "squeeze_dir_precision": 0.3366
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7943,
+          "novel_acc": 0.8955,
+          "hm": 0.8419,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8677,
+          "novel_acc": 0.8823,
+          "hm": 0.875,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_scg": {
+          "base_acc": 0.8677,
+          "novel_acc": 0.8955,
+          "hm": 0.8814,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_naive": {
+          "base_acc": 0.4603,
+          "novel_acc": 0.8955,
+          "hm": 0.608,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.7943,
+          "novel_acc": 0.8955,
+          "hm": 0.8419,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.7943,
+          "novel_acc": 0.8955,
+          "hm": 0.8419,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.823,
+          "novel_acc": 0.8971,
+          "hm": 0.8584,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 2,
+      "n_base": 18,
+      "n_novel": 19,
+      "n_test_samples": 3392,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0834,
+      "novel_pred_as_base": 158,
+      "novel_total": 1895,
+      "auto_diag": {
+        "disagree_rate": 0.0578,
+        "squeeze_dir_rate": 0.0295,
+        "disagree_on_novel_rate": 0.0124,
+        "squeeze_dir_precision": 0.34
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8691,
+          "novel_acc": 0.8823,
+          "hm": 0.8756,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_scg": {
+          "base_acc": 0.8691,
+          "novel_acc": 0.8955,
+          "hm": 0.8821,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_naive": {
+          "base_acc": 0.4375,
+          "novel_acc": 0.8955,
+          "hm": 0.5879,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.825,
+          "novel_acc": 0.8976,
+          "hm": 0.8598,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 3,
+      "n_base": 18,
+      "n_novel": 19,
+      "n_test_samples": 3392,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0871,
+      "novel_pred_as_base": 165,
+      "novel_total": 1895,
+      "auto_diag": {
+        "disagree_rate": 0.0575,
+        "squeeze_dir_rate": 0.0321,
+        "disagree_on_novel_rate": 0.0124,
+        "squeeze_dir_precision": 0.3486
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7896,
+          "novel_acc": 0.8955,
+          "hm": 0.8392,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8764,
+          "novel_acc": 0.8786,
+          "hm": 0.8775,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_scg": {
+          "base_acc": 0.8764,
+          "novel_acc": 0.8955,
+          "hm": 0.8859,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_naive": {
+          "base_acc": 0.4415,
+          "novel_acc": 0.8955,
+          "hm": 0.5915,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.7896,
+          "novel_acc": 0.8955,
+          "hm": 0.8392,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.7896,
+          "novel_acc": 0.8955,
+          "hm": 0.8392,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.829,
+          "novel_acc": 0.896,
+          "hm": 0.8612,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      }
+    },
+    {
+      "dataset": "oxfordpets",
+      "seed": 4,
+      "n_base": 18,
+      "n_novel": 19,
+      "n_test_samples": 3392,
+      "test_sampling": "全量测试集",
+      "novel_squeezed_ratio": 0.0834,
+      "novel_pred_as_base": 158,
+      "novel_total": 1895,
+      "auto_diag": {
+        "disagree_rate": 0.0528,
+        "squeeze_dir_rate": 0.0289,
+        "disagree_on_novel_rate": 0.0106,
+        "squeeze_dir_precision": 0.3265
+      },
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "gate_calibrated": {
+          "base_acc": 0.8798,
+          "novel_acc": 0.8823,
+          "hm": 0.881,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_scg": {
+          "base_acc": 0.8798,
+          "novel_acc": 0.8955,
+          "hm": 0.8876,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_naive": {
+          "base_acc": 0.4415,
+          "novel_acc": 0.8955,
+          "hm": 0.5915,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_fulltext": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_disagree": {
+          "base_acc": 0.7956,
+          "novel_acc": 0.8955,
+          "hm": 0.8426,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        },
+        "decouple_auto_b2n": {
+          "base_acc": 0.8357,
+          "novel_acc": 0.8966,
+          "hm": 0.8651,
+          "n_base_test": 1497,
+          "n_novel_test": 1895
+        }
+      }
+    }
+  ],
+  "peak_vram_mb": 1226.1,
+  "seconds": 194.4,
+  "protocol_note": "decouple_* 依赖 base-to-novel 标准协议下已知测试样本 base/novel 身份；非无监督自动分流。MMRL(CVPR2025) trainers/mmrl.py L419-424 同款做法。"
+}

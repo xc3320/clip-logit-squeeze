@@ -1,0 +1,479 @@
+{
+  "dataset": "flowers102",
+  "tag": "p0_flowers5",
+  "methods": [
+    "clip0",
+    "vis_probe",
+    "naive",
+    "cal_only",
+    "gate_naive",
+    "gate_calibrated",
+    "gate_cal_bal"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.7242,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.6354,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.6769,
+        "std": 0.0009
+      }
+    },
+    "vis_probe": {
+      "base_acc": {
+        "mean": 0.9433,
+        "std": 0.0028
+      },
+      "novel_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.0,
+        "std": 0.0
+      }
+    },
+    "naive": {
+      "base_acc": {
+        "mean": 0.7388,
+        "std": 0.0022
+      },
+      "novel_acc": {
+        "mean": 0.6273,
+        "std": 0.0003
+      },
+      "hm": {
+        "mean": 0.6785,
+        "std": 0.0009
+      }
+    },
+    "cal_only": {
+      "base_acc": {
+        "mean": 0.9205,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.0069,
+        "std": 0.0014
+      },
+      "hm": {
+        "mean": 0.0138,
+        "std": 0.0028
+      }
+    },
+    "gate_naive": {
+      "base_acc": {
+        "mean": 0.3581,
+        "std": 0.0046
+      },
+      "novel_acc": {
+        "mean": 0.6969,
+        "std": 0.0002
+      },
+      "hm": {
+        "mean": 0.4731,
+        "std": 0.004
+      }
+    },
+    "gate_calibrated": {
+      "base_acc": {
+        "mean": 0.9121,
+        "std": 0.0057
+      },
+      "novel_acc": {
+        "mean": 0.6014,
+        "std": 0.0041
+      },
+      "hm": {
+        "mean": 0.7249,
+        "std": 0.0044
+      }
+    },
+    "gate_cal_bal": {
+      "base_acc": {
+        "mean": 0.9113,
+        "std": 0.0057
+      },
+      "novel_acc": {
+        "mean": 0.605,
+        "std": 0.004
+      },
+      "hm": {
+        "mean": 0.7272,
+        "std": 0.0043
+      }
+    }
+  },
+  "mechanism": {
+    "text_std": 3.8417,
+    "text_mean": 22.1014,
+    "vis_std": 0.0635,
+    "vis_mean": 0.0,
+    "vis_to_text_std_ratio": 0.0165,
+    "gate_base_text_weight_mean": 0.7766,
+    "gate_base_text_weight_min": 0.2954,
+    "rel_min": 0.0,
+    "rel_max": 1.0
+  },
+  "per_seed": [
+    {
+      "dataset": "flowers102",
+      "seed": 0,
+      "n_base": 51,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7241,
+          "novel_acc": 0.6354,
+          "hm": 0.6769,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "vis_probe": {
+          "base_acc": 0.9394,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "naive": {
+          "base_acc": 0.738,
+          "novel_acc": 0.6276,
+          "hm": 0.6784,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "cal_only": {
+          "base_acc": 0.9188,
+          "novel_acc": 0.0089,
+          "hm": 0.0176,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_naive": {
+          "base_acc": 0.3561,
+          "novel_acc": 0.6972,
+          "hm": 0.4714,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_calibrated": {
+          "base_acc": 0.9194,
+          "novel_acc": 0.6059,
+          "hm": 0.7304,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.9185,
+          "novel_acc": 0.6089,
+          "hm": 0.7323,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "mechanism": {
+        "text_std": 3.843,
+        "text_mean": 22.1001,
+        "vis_std": 0.0635,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0165,
+        "gate_base_text_weight_mean": 0.7793,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 1,
+      "n_base": 51,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7225,
+          "novel_acc": 0.6354,
+          "hm": 0.6761,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "vis_probe": {
+          "base_acc": 0.9439,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "naive": {
+          "base_acc": 0.7374,
+          "novel_acc": 0.6274,
+          "hm": 0.6779,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "cal_only": {
+          "base_acc": 0.9198,
+          "novel_acc": 0.0082,
+          "hm": 0.0162,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_naive": {
+          "base_acc": 0.36,
+          "novel_acc": 0.6972,
+          "hm": 0.4748,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_calibrated": {
+          "base_acc": 0.912,
+          "novel_acc": 0.6056,
+          "hm": 0.7279,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.9127,
+          "novel_acc": 0.6094,
+          "hm": 0.7308,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "mechanism": {
+        "text_std": 3.8423,
+        "text_mean": 22.1044,
+        "vis_std": 0.0635,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0165,
+        "gate_base_text_weight_mean": 0.7766,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 2,
+      "n_base": 51,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7251,
+          "novel_acc": 0.6354,
+          "hm": 0.6773,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "vis_probe": {
+          "base_acc": 0.941,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "naive": {
+          "base_acc": 0.7393,
+          "novel_acc": 0.6276,
+          "hm": 0.6789,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "cal_only": {
+          "base_acc": 0.9214,
+          "novel_acc": 0.0049,
+          "hm": 0.0098,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_naive": {
+          "base_acc": 0.3658,
+          "novel_acc": 0.6967,
+          "hm": 0.4797,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_calibrated": {
+          "base_acc": 0.9036,
+          "novel_acc": 0.5948,
+          "hm": 0.7174,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.9024,
+          "novel_acc": 0.5991,
+          "hm": 0.7201,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "mechanism": {
+        "text_std": 3.8418,
+        "text_mean": 22.1002,
+        "vis_std": 0.0635,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0165,
+        "gate_base_text_weight_mean": 0.7725,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 3,
+      "n_base": 51,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7219,
+          "novel_acc": 0.6354,
+          "hm": 0.6759,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "vis_probe": {
+          "base_acc": 0.9452,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "naive": {
+          "base_acc": 0.7367,
+          "novel_acc": 0.6269,
+          "hm": 0.6774,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "cal_only": {
+          "base_acc": 0.9239,
+          "novel_acc": 0.0063,
+          "hm": 0.0126,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_naive": {
+          "base_acc": 0.3522,
+          "novel_acc": 0.6967,
+          "hm": 0.4679,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_calibrated": {
+          "base_acc": 0.9085,
+          "novel_acc": 0.6016,
+          "hm": 0.7239,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.9078,
+          "novel_acc": 0.6059,
+          "hm": 0.7267,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "mechanism": {
+        "text_std": 3.8402,
+        "text_mean": 22.1013,
+        "vis_std": 0.0638,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0166,
+        "gate_base_text_weight_mean": 0.7808,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    },
+    {
+      "dataset": "flowers102",
+      "seed": 4,
+      "n_base": 51,
+      "n_novel": 51,
+      "logit_scale": 100.0,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.7274,
+          "novel_acc": 0.6354,
+          "hm": 0.6783,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "vis_probe": {
+          "base_acc": 0.9471,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "naive": {
+          "base_acc": 0.7428,
+          "novel_acc": 0.6272,
+          "hm": 0.6801,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "cal_only": {
+          "base_acc": 0.9185,
+          "novel_acc": 0.0063,
+          "hm": 0.0126,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_naive": {
+          "base_acc": 0.3564,
+          "novel_acc": 0.6967,
+          "hm": 0.4716,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_calibrated": {
+          "base_acc": 0.9172,
+          "novel_acc": 0.5993,
+          "hm": 0.7249,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        },
+        "gate_cal_bal": {
+          "base_acc": 0.9152,
+          "novel_acc": 0.6019,
+          "hm": 0.7262,
+          "n_base_test": 3103,
+          "n_novel_test": 4270
+        }
+      },
+      "mechanism": {
+        "text_std": 3.8412,
+        "text_mean": 22.101,
+        "vis_std": 0.0634,
+        "vis_mean": 0.0,
+        "vis_to_text_std_ratio": 0.0165,
+        "gate_base_text_weight_mean": 0.7738,
+        "gate_base_text_weight_min": 0.2954,
+        "gate_novel_text_weight": 1.0,
+        "rel_min": 0.0,
+        "rel_max": 1.0
+      }
+    }
+  ],
+  "peak_vram_mb": 1235.3,
+  "seconds": 392.8
+}

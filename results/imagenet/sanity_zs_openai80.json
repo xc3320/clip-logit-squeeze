@@ -1,0 +1,10 @@
+{
+  "top1": 0.65102,
+  "correct": 32551,
+  "total": 50000,
+  "classes": 1000,
+  "max_per_class": 50,
+  "templates": "openai80",
+  "reference": 0.6832,
+  "verdict": "FAIL"
+}

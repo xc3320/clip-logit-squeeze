@@ -1,0 +1,346 @@
+{
+  "dataset": "dtd",
+  "tag": "v1",
+  "scales": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "0.0": {
+      "base_acc": 0.3799,
+      "novel_acc": 0.491,
+      "hm": 0.4283,
+      "squeeze_rate": 0.2326
+    },
+    "0.25": {
+      "base_acc": 0.3891,
+      "novel_acc": 0.4882,
+      "hm": 0.4331,
+      "squeeze_rate": 0.2421
+    },
+    "0.5": {
+      "base_acc": 0.3963,
+      "novel_acc": 0.4847,
+      "hm": 0.4361,
+      "squeeze_rate": 0.251
+    },
+    "1.0": {
+      "base_acc": 0.4147,
+      "novel_acc": 0.4781,
+      "hm": 0.4441,
+      "squeeze_rate": 0.27
+    },
+    "2.0": {
+      "base_acc": 0.4544,
+      "novel_acc": 0.4599,
+      "hm": 0.4572,
+      "squeeze_rate": 0.3108
+    },
+    "4.0": {
+      "base_acc": 0.536,
+      "novel_acc": 0.4157,
+      "hm": 0.4682,
+      "squeeze_rate": 0.3968
+    },
+    "8.0": {
+      "base_acc": 0.6823,
+      "novel_acc": 0.3004,
+      "hm": 0.4172,
+      "squeeze_rate": 0.5933
+    }
+  },
+  "per_seed": [
+    {
+      "dataset": "dtd",
+      "seed": 0,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.3809,
+          "novel_acc": 0.491,
+          "hm": 0.429,
+          "squeeze_rate": 0.2326
+        },
+        "0.25": {
+          "base_acc": 0.3888,
+          "novel_acc": 0.4882,
+          "hm": 0.4329,
+          "squeeze_rate": 0.2417
+        },
+        "0.5": {
+          "base_acc": 0.3951,
+          "novel_acc": 0.484,
+          "hm": 0.435,
+          "squeeze_rate": 0.2517
+        },
+        "1.0": {
+          "base_acc": 0.416,
+          "novel_acc": 0.4792,
+          "hm": 0.4453,
+          "squeeze_rate": 0.2677
+        },
+        "2.0": {
+          "base_acc": 0.4532,
+          "novel_acc": 0.4628,
+          "hm": 0.458,
+          "squeeze_rate": 0.3073
+        },
+        "4.0": {
+          "base_acc": 0.5339,
+          "novel_acc": 0.4177,
+          "hm": 0.4687,
+          "squeeze_rate": 0.3924
+        },
+        "8.0": {
+          "base_acc": 0.6835,
+          "novel_acc": 0.3031,
+          "hm": 0.42,
+          "squeeze_rate": 0.5924
+        }
+      }
+    },
+    {
+      "dataset": "dtd",
+      "seed": 1,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.3796,
+          "novel_acc": 0.491,
+          "hm": 0.4282,
+          "squeeze_rate": 0.2326
+        },
+        "0.25": {
+          "base_acc": 0.3892,
+          "novel_acc": 0.4885,
+          "hm": 0.4333,
+          "squeeze_rate": 0.2413
+        },
+        "0.5": {
+          "base_acc": 0.3955,
+          "novel_acc": 0.4858,
+          "hm": 0.436,
+          "squeeze_rate": 0.249
+        },
+        "1.0": {
+          "base_acc": 0.4114,
+          "novel_acc": 0.4778,
+          "hm": 0.4421,
+          "squeeze_rate": 0.2687
+        },
+        "2.0": {
+          "base_acc": 0.4515,
+          "novel_acc": 0.4618,
+          "hm": 0.4566,
+          "squeeze_rate": 0.3066
+        },
+        "4.0": {
+          "base_acc": 0.5297,
+          "novel_acc": 0.4135,
+          "hm": 0.4645,
+          "squeeze_rate": 0.399
+        },
+        "8.0": {
+          "base_acc": 0.6718,
+          "novel_acc": 0.2938,
+          "hm": 0.4088,
+          "squeeze_rate": 0.5965
+        }
+      }
+    },
+    {
+      "dataset": "dtd",
+      "seed": 2,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.3796,
+          "novel_acc": 0.491,
+          "hm": 0.4282,
+          "squeeze_rate": 0.2326
+        },
+        "0.25": {
+          "base_acc": 0.3892,
+          "novel_acc": 0.4872,
+          "hm": 0.4327,
+          "squeeze_rate": 0.2444
+        },
+        "0.5": {
+          "base_acc": 0.3984,
+          "novel_acc": 0.4844,
+          "hm": 0.4372,
+          "squeeze_rate": 0.2521
+        },
+        "1.0": {
+          "base_acc": 0.4156,
+          "novel_acc": 0.4774,
+          "hm": 0.4443,
+          "squeeze_rate": 0.2715
+        },
+        "2.0": {
+          "base_acc": 0.4586,
+          "novel_acc": 0.4583,
+          "hm": 0.4585,
+          "squeeze_rate": 0.3128
+        },
+        "4.0": {
+          "base_acc": 0.5397,
+          "novel_acc": 0.4153,
+          "hm": 0.4694,
+          "squeeze_rate": 0.4003
+        },
+        "8.0": {
+          "base_acc": 0.6902,
+          "novel_acc": 0.3045,
+          "hm": 0.4226,
+          "squeeze_rate": 0.592
+        }
+      }
+    },
+    {
+      "dataset": "dtd",
+      "seed": 3,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.3775,
+          "novel_acc": 0.491,
+          "hm": 0.4268,
+          "squeeze_rate": 0.2326
+        },
+        "0.25": {
+          "base_acc": 0.3867,
+          "novel_acc": 0.4889,
+          "hm": 0.4318,
+          "squeeze_rate": 0.241
+        },
+        "0.5": {
+          "base_acc": 0.3938,
+          "novel_acc": 0.4844,
+          "hm": 0.4344,
+          "squeeze_rate": 0.251
+        },
+        "1.0": {
+          "base_acc": 0.4122,
+          "novel_acc": 0.4774,
+          "hm": 0.4424,
+          "squeeze_rate": 0.2715
+        },
+        "2.0": {
+          "base_acc": 0.454,
+          "novel_acc": 0.4569,
+          "hm": 0.4555,
+          "squeeze_rate": 0.3146
+        },
+        "4.0": {
+          "base_acc": 0.5401,
+          "novel_acc": 0.4167,
+          "hm": 0.4704,
+          "squeeze_rate": 0.3931
+        },
+        "8.0": {
+          "base_acc": 0.681,
+          "novel_acc": 0.3021,
+          "hm": 0.4185,
+          "squeeze_rate": 0.5906
+        }
+      }
+    },
+    {
+      "dataset": "dtd",
+      "seed": 4,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.3817,
+          "novel_acc": 0.491,
+          "hm": 0.4295,
+          "squeeze_rate": 0.2326
+        },
+        "0.25": {
+          "base_acc": 0.3917,
+          "novel_acc": 0.4882,
+          "hm": 0.4347,
+          "squeeze_rate": 0.242
+        },
+        "0.5": {
+          "base_acc": 0.3988,
+          "novel_acc": 0.4851,
+          "hm": 0.4377,
+          "squeeze_rate": 0.251
+        },
+        "1.0": {
+          "base_acc": 0.4185,
+          "novel_acc": 0.4785,
+          "hm": 0.4465,
+          "squeeze_rate": 0.2705
+        },
+        "2.0": {
+          "base_acc": 0.4548,
+          "novel_acc": 0.4597,
+          "hm": 0.4573,
+          "squeeze_rate": 0.3128
+        },
+        "4.0": {
+          "base_acc": 0.5364,
+          "novel_acc": 0.4153,
+          "hm": 0.4681,
+          "squeeze_rate": 0.399
+        },
+        "8.0": {
+          "base_acc": 0.6848,
+          "novel_acc": 0.2986,
+          "hm": 0.4159,
+          "squeeze_rate": 0.5948
+        }
+      }
+    }
+  ],
+  "seconds": 198.6
+}

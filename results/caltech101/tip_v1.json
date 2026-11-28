@@ -1,0 +1,571 @@
+{
+  "dataset": "caltech101",
+  "tag": "v1",
+  "methods": [
+    "clip0",
+    "tip_raw",
+    "tip_raw_a1",
+    "tip_cal",
+    "scg_vis",
+    "tip_scg"
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "clip0": {
+      "base_acc": {
+        "mean": 0.812,
+        "std": 0.0016
+      },
+      "novel_acc": {
+        "mean": 0.9229,
+        "std": 0.0
+      },
+      "hm": {
+        "mean": 0.8639,
+        "std": 0.0009
+      },
+      "squeeze_rate": {
+        "mean": 0.0241,
+        "std": 0.0
+      }
+    },
+    "tip_raw": {
+      "base_acc": {
+        "mean": 0.8953,
+        "std": 0.0312
+      },
+      "novel_acc": {
+        "mean": 0.7847,
+        "std": 0.0754
+      },
+      "hm": {
+        "mean": 0.8329,
+        "std": 0.0274
+      },
+      "squeeze_rate": {
+        "mean": 0.1691,
+        "std": 0.0795
+      }
+    },
+    "tip_raw_a1": {
+      "base_acc": {
+        "mean": 0.8318,
+        "std": 0.0074
+      },
+      "novel_acc": {
+        "mean": 0.9177,
+        "std": 0.0022
+      },
+      "hm": {
+        "mean": 0.8727,
+        "std": 0.0031
+      },
+      "squeeze_rate": {
+        "mean": 0.0295,
+        "std": 0.0024
+      }
+    },
+    "tip_cal": {
+      "base_acc": {
+        "mean": 0.9126,
+        "std": 0.0051
+      },
+      "novel_acc": {
+        "mean": 0.0001,
+        "std": 0.0001
+      },
+      "hm": {
+        "mean": 0.0001,
+        "std": 0.0002
+      },
+      "squeeze_rate": {
+        "mean": 0.9999,
+        "std": 0.0001
+      }
+    },
+    "scg_vis": {
+      "base_acc": {
+        "mean": 0.8791,
+        "std": 0.002
+      },
+      "novel_acc": {
+        "mean": 0.9177,
+        "std": 0.0005
+      },
+      "hm": {
+        "mean": 0.898,
+        "std": 0.0012
+      },
+      "squeeze_rate": {
+        "mean": 0.0302,
+        "std": 0.0006
+      }
+    },
+    "tip_scg": {
+      "base_acc": {
+        "mean": 0.8994,
+        "std": 0.0023
+      },
+      "novel_acc": {
+        "mean": 0.893,
+        "std": 0.0089
+      },
+      "hm": {
+        "mean": 0.8961,
+        "std": 0.0041
+      },
+      "squeeze_rate": {
+        "mean": 0.056,
+        "std": 0.0095
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "dataset": "caltech101",
+      "seed": 0,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.93,
+      "n_base": 50,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8146,
+          "novel_acc": 0.9229,
+          "hm": 0.8654,
+          "squeeze_rate": 0.0241,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw": {
+          "base_acc": 0.9149,
+          "novel_acc": 0.729,
+          "hm": 0.8114,
+          "squeeze_rate": 0.2266,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8386,
+          "novel_acc": 0.9169,
+          "hm": 0.876,
+          "squeeze_rate": 0.0305,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_cal": {
+          "base_acc": 0.912,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "scg_vis": {
+          "base_acc": 0.8807,
+          "novel_acc": 0.9175,
+          "hm": 0.8987,
+          "squeeze_rate": 0.0305,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_scg": {
+          "base_acc": 0.8982,
+          "novel_acc": 0.8972,
+          "hm": 0.8977,
+          "squeeze_rate": 0.0514,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.9175,
+        "a0.5_b4.0": 0.915,
+        "a1.0_b4.0": 0.9137,
+        "a2.0_b4.0": 0.91,
+        "a4.0_b4.0": 0.9062,
+        "a8.0_b4.0": 0.8925,
+        "a16.0_b4.0": 0.8812,
+        "a0.25_b8.0": 0.9187,
+        "a0.5_b8.0": 0.92,
+        "a1.0_b8.0": 0.9225,
+        "a2.0_b8.0": 0.9262,
+        "a4.0_b8.0": 0.9225,
+        "a8.0_b8.0": 0.9212,
+        "a16.0_b8.0": 0.925,
+        "a0.25_b16.0": 0.92,
+        "a0.5_b16.0": 0.9187,
+        "a1.0_b16.0": 0.92,
+        "a2.0_b16.0": 0.9262,
+        "a4.0_b16.0": 0.9262,
+        "a8.0_b16.0": 0.9237,
+        "a16.0_b16.0": 0.93,
+        "a0.25_b32.0": 0.9175,
+        "a0.5_b32.0": 0.9175,
+        "a1.0_b32.0": 0.9175,
+        "a2.0_b32.0": 0.9187,
+        "a4.0_b32.0": 0.9237,
+        "a8.0_b32.0": 0.9262,
+        "a16.0_b32.0": 0.9237
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 1,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.9512,
+      "n_base": 50,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8102,
+          "novel_acc": 0.9229,
+          "hm": 0.8629,
+          "squeeze_rate": 0.0241,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw": {
+          "base_acc": 0.9152,
+          "novel_acc": 0.7309,
+          "hm": 0.8127,
+          "squeeze_rate": 0.2275,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8339,
+          "novel_acc": 0.9165,
+          "hm": 0.8733,
+          "squeeze_rate": 0.0308,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_cal": {
+          "base_acc": 0.9143,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "scg_vis": {
+          "base_acc": 0.8815,
+          "novel_acc": 0.9181,
+          "hm": 0.8994,
+          "squeeze_rate": 0.0298,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_scg": {
+          "base_acc": 0.9027,
+          "novel_acc": 0.8969,
+          "hm": 0.8998,
+          "squeeze_rate": 0.052,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.935,
+        "a0.5_b4.0": 0.9325,
+        "a1.0_b4.0": 0.9287,
+        "a2.0_b4.0": 0.9275,
+        "a4.0_b4.0": 0.92,
+        "a8.0_b4.0": 0.915,
+        "a16.0_b4.0": 0.9013,
+        "a0.25_b8.0": 0.935,
+        "a0.5_b8.0": 0.9375,
+        "a1.0_b8.0": 0.94,
+        "a2.0_b8.0": 0.94,
+        "a4.0_b8.0": 0.9462,
+        "a8.0_b8.0": 0.94,
+        "a16.0_b8.0": 0.9325,
+        "a0.25_b16.0": 0.935,
+        "a0.5_b16.0": 0.935,
+        "a1.0_b16.0": 0.9362,
+        "a2.0_b16.0": 0.9375,
+        "a4.0_b16.0": 0.9437,
+        "a8.0_b16.0": 0.9475,
+        "a16.0_b16.0": 0.9512,
+        "a0.25_b32.0": 0.935,
+        "a0.5_b32.0": 0.9337,
+        "a1.0_b32.0": 0.9337,
+        "a2.0_b32.0": 0.935,
+        "a4.0_b32.0": 0.9375,
+        "a8.0_b32.0": 0.935,
+        "a16.0_b32.0": 0.9362
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 2,
+      "alpha": 16.0,
+      "beta": 16.0,
+      "loo_acc": 0.9412,
+      "n_base": 50,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8117,
+          "novel_acc": 0.9229,
+          "hm": 0.8637,
+          "squeeze_rate": 0.0241,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw": {
+          "base_acc": 0.9084,
+          "novel_acc": 0.7299,
+          "hm": 0.8094,
+          "squeeze_rate": 0.2272,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8328,
+          "novel_acc": 0.9165,
+          "hm": 0.8727,
+          "squeeze_rate": 0.0308,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_cal": {
+          "base_acc": 0.9054,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "scg_vis": {
+          "base_acc": 0.8783,
+          "novel_acc": 0.9184,
+          "hm": 0.8979,
+          "squeeze_rate": 0.0292,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_scg": {
+          "base_acc": 0.8965,
+          "novel_acc": 0.8997,
+          "hm": 0.8981,
+          "squeeze_rate": 0.0489,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.9212,
+        "a0.5_b4.0": 0.925,
+        "a1.0_b4.0": 0.9237,
+        "a2.0_b4.0": 0.9237,
+        "a4.0_b4.0": 0.9175,
+        "a8.0_b4.0": 0.91,
+        "a16.0_b4.0": 0.89,
+        "a0.25_b8.0": 0.9212,
+        "a0.5_b8.0": 0.9262,
+        "a1.0_b8.0": 0.93,
+        "a2.0_b8.0": 0.94,
+        "a4.0_b8.0": 0.9387,
+        "a8.0_b8.0": 0.935,
+        "a16.0_b8.0": 0.935,
+        "a0.25_b16.0": 0.9162,
+        "a0.5_b16.0": 0.9212,
+        "a1.0_b16.0": 0.9237,
+        "a2.0_b16.0": 0.9337,
+        "a4.0_b16.0": 0.93,
+        "a8.0_b16.0": 0.9325,
+        "a16.0_b16.0": 0.9412,
+        "a0.25_b32.0": 0.915,
+        "a0.5_b32.0": 0.915,
+        "a1.0_b32.0": 0.9162,
+        "a2.0_b32.0": 0.9187,
+        "a4.0_b32.0": 0.9237,
+        "a8.0_b32.0": 0.9287,
+        "a16.0_b32.0": 0.9262
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 3,
+      "alpha": 8.0,
+      "beta": 16.0,
+      "loo_acc": 0.9537,
+      "n_base": 50,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8106,
+          "novel_acc": 0.9229,
+          "hm": 0.8631,
+          "squeeze_rate": 0.0241,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw": {
+          "base_acc": 0.9044,
+          "novel_acc": 0.8124,
+          "hm": 0.8559,
+          "squeeze_rate": 0.1384,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8362,
+          "novel_acc": 0.9165,
+          "hm": 0.8745,
+          "squeeze_rate": 0.0308,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_cal": {
+          "base_acc": 0.9209,
+          "novel_acc": 0.0,
+          "hm": 0.0,
+          "squeeze_rate": 1.0,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "scg_vis": {
+          "base_acc": 0.8758,
+          "novel_acc": 0.9169,
+          "hm": 0.8959,
+          "squeeze_rate": 0.0308,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_scg": {
+          "base_acc": 0.898,
+          "novel_acc": 0.8959,
+          "hm": 0.897,
+          "squeeze_rate": 0.0527,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.9312,
+        "a0.5_b4.0": 0.9312,
+        "a1.0_b4.0": 0.9275,
+        "a2.0_b4.0": 0.925,
+        "a4.0_b4.0": 0.9162,
+        "a8.0_b4.0": 0.905,
+        "a16.0_b4.0": 0.8937,
+        "a0.25_b8.0": 0.9325,
+        "a0.5_b8.0": 0.9362,
+        "a1.0_b8.0": 0.9387,
+        "a2.0_b8.0": 0.9462,
+        "a4.0_b8.0": 0.9437,
+        "a8.0_b8.0": 0.935,
+        "a16.0_b8.0": 0.9275,
+        "a0.25_b16.0": 0.9262,
+        "a0.5_b16.0": 0.9262,
+        "a1.0_b16.0": 0.9337,
+        "a2.0_b16.0": 0.9387,
+        "a4.0_b16.0": 0.9487,
+        "a8.0_b16.0": 0.9537,
+        "a16.0_b16.0": 0.9512,
+        "a0.25_b32.0": 0.9262,
+        "a0.5_b32.0": 0.9262,
+        "a1.0_b32.0": 0.9262,
+        "a2.0_b32.0": 0.9262,
+        "a4.0_b32.0": 0.93,
+        "a8.0_b32.0": 0.9375,
+        "a16.0_b32.0": 0.9425
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 4,
+      "alpha": 4.0,
+      "beta": 32.0,
+      "loo_acc": 0.9312,
+      "n_base": 50,
+      "n_novel": 51,
+      "methods": {
+        "clip0": {
+          "base_acc": 0.8127,
+          "novel_acc": 0.9229,
+          "hm": 0.8643,
+          "squeeze_rate": 0.0241,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw": {
+          "base_acc": 0.8335,
+          "novel_acc": 0.9213,
+          "hm": 0.8752,
+          "squeeze_rate": 0.0257,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_raw_a1": {
+          "base_acc": 0.8176,
+          "novel_acc": 0.9222,
+          "hm": 0.8668,
+          "squeeze_rate": 0.0248,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_cal": {
+          "base_acc": 0.9103,
+          "novel_acc": 0.0003,
+          "hm": 0.0006,
+          "squeeze_rate": 0.9997,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "scg_vis": {
+          "base_acc": 0.879,
+          "novel_acc": 0.9178,
+          "hm": 0.898,
+          "squeeze_rate": 0.0305,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        },
+        "tip_scg": {
+          "base_acc": 0.9014,
+          "novel_acc": 0.8753,
+          "hm": 0.8881,
+          "squeeze_rate": 0.0749,
+          "n_base_test": 4726,
+          "n_novel_test": 3151
+        }
+      },
+      "alpha_grid": {
+        "a0.25_b4.0": 0.9212,
+        "a0.5_b4.0": 0.9212,
+        "a1.0_b4.0": 0.9087,
+        "a2.0_b4.0": 0.8937,
+        "a4.0_b4.0": 0.8963,
+        "a8.0_b4.0": 0.89,
+        "a16.0_b4.0": 0.88,
+        "a0.25_b8.0": 0.9262,
+        "a0.5_b8.0": 0.9262,
+        "a1.0_b8.0": 0.9225,
+        "a2.0_b8.0": 0.9162,
+        "a4.0_b8.0": 0.9062,
+        "a8.0_b8.0": 0.905,
+        "a16.0_b8.0": 0.9,
+        "a0.25_b16.0": 0.9237,
+        "a0.5_b16.0": 0.9262,
+        "a1.0_b16.0": 0.9275,
+        "a2.0_b16.0": 0.9287,
+        "a4.0_b16.0": 0.9237,
+        "a8.0_b16.0": 0.915,
+        "a16.0_b16.0": 0.9125,
+        "a0.25_b32.0": 0.9237,
+        "a0.5_b32.0": 0.9225,
+        "a1.0_b32.0": 0.9237,
+        "a2.0_b32.0": 0.9237,
+        "a4.0_b32.0": 0.9312,
+        "a8.0_b32.0": 0.93,
+        "a16.0_b32.0": 0.925
+      }
+    }
+  ],
+  "seconds": 775.9
+}

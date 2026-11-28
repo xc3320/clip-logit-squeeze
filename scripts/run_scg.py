@@ -105,6 +105,13 @@ def run_seed(dataset, seed, cfg, model, preprocess, tokenizer, device, dtype):
 
     is_base_test = (test_df["split"] == "base_test").to_numpy()
     gts = test_df["class_name"].tolist()
+    novel_pos = [j for j in range(len(gts)) if not is_base_test[j]]
+    base_set = set(base_idx)
+
+    def squeeze_on(logits):
+        pred = logits.argmax(dim=-1).cpu().tolist()
+        return (sum(1 for j in novel_pos if pred[j] in base_set) / len(novel_pos)
+                if novel_pos else 0.0)
 
     def acc_on(logits, want_base):
         pred = logits.argmax(dim=-1).cpu().tolist()
@@ -140,6 +147,7 @@ def run_seed(dataset, seed, cfg, model, preprocess, tokenizer, device, dtype):
         n, nn = acc_on(logits, False)
         hm = 2 * b * n / (b + n) if (b + n) > 0 else 0.0
         rec = {"base_acc": round(b, 4), "novel_acc": round(n, 4), "hm": round(hm, 4),
+               "squeeze_rate": round(squeeze_on(logits), 4),
                "n_base_test": nb, "n_novel_test": nn}
         out["methods"][m] = rec
 
@@ -167,7 +175,23 @@ def main():
     ap.add_argument("--dataset", default="dtd")
     ap.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2, 3, 4])
     ap.add_argument("--tag", default="v1")
+    ap.add_argument("--fresh", action="store_true",
+                    help="忽略已有断点，从头重跑（默认自动续跑未完成 seeds）")
     args = ap.parse_args()
+
+    outdir = os.path.join(ROOT, "results", args.dataset)
+    os.makedirs(outdir, exist_ok=True)
+    fp = os.path.join(outdir, f"scg_{args.tag}.json")
+    done_seeds = {}
+    if not args.fresh and os.path.exists(fp):
+        try:
+            prev = json.load(open(fp, encoding="utf-8"))
+            for r in prev.get("per_seed", []):
+                done_seeds[r["seed"]] = r
+            if done_seeds:
+                print(f"[resume] 已完成 seeds {sorted(done_seeds)}，将跳过", flush=True)
+        except Exception as e:
+            print(f"[resume] 断点读取失败，从头跑: {e}", flush=True)
 
     cfg = load_cfg(args.config)
     if not torch.cuda.is_available():
@@ -186,14 +210,24 @@ def main():
     t0 = time.time()
     results = []
     for s in args.seeds:
+        if s in done_seeds:
+            results.append(done_seeds[s])
+            print(f"[seed {s}] 跳过（断点已有）", flush=True)
+            continue
         r = run_seed(args.dataset, s, cfg, model, preprocess, tokenizer, device, dtype)
         if r is None:
-            print(f"[跳过] seed={s} 无真实产物")
+            print(f"[跳过] seed={s} 无真实产物", flush=True)
             continue
         results.append(r)
         print(f"[seed {s}] " + " | ".join(
             f"{m}:HM={d['hm']:.4f}(B{d['base_acc']:.3f}/N{d['novel_acc']:.3f})"
             for m, d in r["methods"].items()), flush=True)
+        # 每完成一个 seed 落盘，防止长实验被中断后丢失已完成 seeds
+        partial = {"dataset": args.dataset, "tag": args.tag,
+                   "methods": METHODS, "n_seeds": len(results),
+                   "per_seed": results, "partial": True}
+        with open(fp, "w", encoding="utf-8") as f:
+            json.dump(partial, f, indent=2, ensure_ascii=False)
 
     if not results:
         print("[停止] 无任何真实结果。")
@@ -204,7 +238,7 @@ def main():
     for m in METHODS:
         rows = [r["methods"][m] for r in results]
         summary[m] = {}
-        for k in ["base_acc", "novel_acc", "hm"]:
+        for k in ["base_acc", "novel_acc", "hm", "squeeze_rate"]:
             vals = [row[k] for row in rows]
             mean = sum(vals) / len(vals)
             std = (sum((v - mean) ** 2 for v in vals) / len(vals)) ** 0.5

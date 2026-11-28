@@ -1,0 +1,346 @@
+{
+  "dataset": "caltech101",
+  "tag": "v1",
+  "scales": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "n_seeds": 5,
+  "summary": {
+    "0.0": {
+      "base_acc": 0.812,
+      "novel_acc": 0.9229,
+      "hm": 0.8639,
+      "squeeze_rate": 0.0241
+    },
+    "0.25": {
+      "base_acc": 0.8195,
+      "novel_acc": 0.9202,
+      "hm": 0.8669,
+      "squeeze_rate": 0.0271
+    },
+    "0.5": {
+      "base_acc": 0.8245,
+      "novel_acc": 0.919,
+      "hm": 0.8692,
+      "squeeze_rate": 0.0284
+    },
+    "1.0": {
+      "base_acc": 0.8402,
+      "novel_acc": 0.9166,
+      "hm": 0.8767,
+      "squeeze_rate": 0.0311
+    },
+    "2.0": {
+      "base_acc": 0.8645,
+      "novel_acc": 0.9071,
+      "hm": 0.8853,
+      "squeeze_rate": 0.042
+    },
+    "4.0": {
+      "base_acc": 0.8921,
+      "novel_acc": 0.8845,
+      "hm": 0.8883,
+      "squeeze_rate": 0.0654
+    },
+    "8.0": {
+      "base_acc": 0.9172,
+      "novel_acc": 0.8195,
+      "hm": 0.8656,
+      "squeeze_rate": 0.1351
+    }
+  },
+  "per_seed": [
+    {
+      "dataset": "caltech101",
+      "seed": 0,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.8146,
+          "novel_acc": 0.9229,
+          "hm": 0.8654,
+          "squeeze_rate": 0.0241
+        },
+        "0.25": {
+          "base_acc": 0.8225,
+          "novel_acc": 0.9203,
+          "hm": 0.8687,
+          "squeeze_rate": 0.027
+        },
+        "0.5": {
+          "base_acc": 0.8278,
+          "novel_acc": 0.9191,
+          "hm": 0.871,
+          "squeeze_rate": 0.0282
+        },
+        "1.0": {
+          "base_acc": 0.8436,
+          "novel_acc": 0.9169,
+          "hm": 0.8787,
+          "squeeze_rate": 0.0311
+        },
+        "2.0": {
+          "base_acc": 0.8694,
+          "novel_acc": 0.9076,
+          "hm": 0.8881,
+          "squeeze_rate": 0.0413
+        },
+        "4.0": {
+          "base_acc": 0.8927,
+          "novel_acc": 0.8848,
+          "hm": 0.8887,
+          "squeeze_rate": 0.0651
+        },
+        "8.0": {
+          "base_acc": 0.9067,
+          "novel_acc": 0.8201,
+          "hm": 0.8612,
+          "squeeze_rate": 0.1339
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 1,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.8102,
+          "novel_acc": 0.9229,
+          "hm": 0.8629,
+          "squeeze_rate": 0.0241
+        },
+        "0.25": {
+          "base_acc": 0.8176,
+          "novel_acc": 0.92,
+          "hm": 0.8658,
+          "squeeze_rate": 0.0273
+        },
+        "0.5": {
+          "base_acc": 0.822,
+          "novel_acc": 0.9191,
+          "hm": 0.8679,
+          "squeeze_rate": 0.0282
+        },
+        "1.0": {
+          "base_acc": 0.8386,
+          "novel_acc": 0.9165,
+          "hm": 0.8758,
+          "squeeze_rate": 0.0311
+        },
+        "2.0": {
+          "base_acc": 0.862,
+          "novel_acc": 0.9067,
+          "hm": 0.8838,
+          "squeeze_rate": 0.0425
+        },
+        "4.0": {
+          "base_acc": 0.8881,
+          "novel_acc": 0.8848,
+          "hm": 0.8864,
+          "squeeze_rate": 0.0651
+        },
+        "8.0": {
+          "base_acc": 0.9099,
+          "novel_acc": 0.8194,
+          "hm": 0.8623,
+          "squeeze_rate": 0.1352
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 2,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.8117,
+          "novel_acc": 0.9229,
+          "hm": 0.8637,
+          "squeeze_rate": 0.0241
+        },
+        "0.25": {
+          "base_acc": 0.8189,
+          "novel_acc": 0.9203,
+          "hm": 0.8666,
+          "squeeze_rate": 0.027
+        },
+        "0.5": {
+          "base_acc": 0.8242,
+          "novel_acc": 0.9188,
+          "hm": 0.8689,
+          "squeeze_rate": 0.0286
+        },
+        "1.0": {
+          "base_acc": 0.8379,
+          "novel_acc": 0.9165,
+          "hm": 0.8755,
+          "squeeze_rate": 0.0311
+        },
+        "2.0": {
+          "base_acc": 0.8637,
+          "novel_acc": 0.9076,
+          "hm": 0.8851,
+          "squeeze_rate": 0.0416
+        },
+        "4.0": {
+          "base_acc": 0.895,
+          "novel_acc": 0.8873,
+          "hm": 0.8912,
+          "squeeze_rate": 0.0625
+        },
+        "8.0": {
+          "base_acc": 0.9135,
+          "novel_acc": 0.8232,
+          "hm": 0.866,
+          "squeeze_rate": 0.1317
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 3,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.8106,
+          "novel_acc": 0.9229,
+          "hm": 0.8631,
+          "squeeze_rate": 0.0241
+        },
+        "0.25": {
+          "base_acc": 0.8187,
+          "novel_acc": 0.92,
+          "hm": 0.8664,
+          "squeeze_rate": 0.0273
+        },
+        "0.5": {
+          "base_acc": 0.8235,
+          "novel_acc": 0.9188,
+          "hm": 0.8685,
+          "squeeze_rate": 0.0286
+        },
+        "1.0": {
+          "base_acc": 0.8394,
+          "novel_acc": 0.9165,
+          "hm": 0.8763,
+          "squeeze_rate": 0.0311
+        },
+        "2.0": {
+          "base_acc": 0.8629,
+          "novel_acc": 0.9064,
+          "hm": 0.8841,
+          "squeeze_rate": 0.0428
+        },
+        "4.0": {
+          "base_acc": 0.8902,
+          "novel_acc": 0.8829,
+          "hm": 0.8865,
+          "squeeze_rate": 0.067
+        },
+        "8.0": {
+          "base_acc": 0.92,
+          "novel_acc": 0.8156,
+          "hm": 0.8647,
+          "squeeze_rate": 0.139
+        }
+      }
+    },
+    {
+      "dataset": "caltech101",
+      "seed": 4,
+      "scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "curve": {
+        "0.0": {
+          "base_acc": 0.8127,
+          "novel_acc": 0.9229,
+          "hm": 0.8643,
+          "squeeze_rate": 0.0241
+        },
+        "0.25": {
+          "base_acc": 0.8197,
+          "novel_acc": 0.9203,
+          "hm": 0.8671,
+          "squeeze_rate": 0.027
+        },
+        "0.5": {
+          "base_acc": 0.8252,
+          "novel_acc": 0.9191,
+          "hm": 0.8696,
+          "squeeze_rate": 0.0282
+        },
+        "1.0": {
+          "base_acc": 0.8413,
+          "novel_acc": 0.9165,
+          "hm": 0.8773,
+          "squeeze_rate": 0.0311
+        },
+        "2.0": {
+          "base_acc": 0.8644,
+          "novel_acc": 0.9073,
+          "hm": 0.8853,
+          "squeeze_rate": 0.0419
+        },
+        "4.0": {
+          "base_acc": 0.8946,
+          "novel_acc": 0.8826,
+          "hm": 0.8886,
+          "squeeze_rate": 0.0673
+        },
+        "8.0": {
+          "base_acc": 0.9361,
+          "novel_acc": 0.8191,
+          "hm": 0.8737,
+          "squeeze_rate": 0.1355
+        }
+      }
+    }
+  ],
+  "seconds": 290.1
+}
